@@ -1,1 +1,4 @@
 case-workbench/solutions/**/*.py -text
+analysis/transfer-study/protocol.json -text
+analysis/transfer-study/probes.py -text
+analysis/transfer-study/run.py -text

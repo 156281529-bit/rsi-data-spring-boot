@@ -1,0 +1,1235 @@
+{
+  "primary": {
+    "started_utc": "2026-11-27T17:45:31.554217+00:00",
+    "protocol_sha256": "848f5786378d2780703ee43fbbbe8d6a12fa93982f65d94b3b7c895f64d20bd4",
+    "script_hashes": {
+      "probes.py": "5d1324dba67cadc156154b987905c53b6e0d42d7d46c3d890cf5abeb73e6b4fa",
+      "run.py": "de4c084943219f34642997a0f925208df1bbe9e3b7b0211905cd6b685a280a41"
+    },
+    "dataset_sha256": "7d5d1fc079ae6f5d7edba68912a200b781b4d30e7ac636817b70204726806f1f",
+    "tasks": [
+      {
+        "task": "abc322_c",
+        "original_sha256": "b0e8e0d8d67d813e97042237b962fdaac6b739e8ebaaf7a8c15e08640fdf74c5",
+        "private_groups": 12,
+        "public_groups": 2,
+        "generated_distinct": 139,
+        "control_false_alarms": 0,
+        "variants": [
+          {
+            "site": "4:omit_first",
+            "code_sha256": "5029b9cc9c0ccce2b6d6a0dbeac8edf4b4aae4316b3774db67864c73553f1d4d",
+            "label": "caught_public"
+          },
+          {
+            "site": "4:omit_last",
+            "code_sha256": "e68c20fa4835b5ed416a51fce1afb15ac2e3afeedc01ee0cb3cafe612558a3b3",
+            "label": "caught_public"
+          },
+          {
+            "site": "25:offset-1",
+            "code_sha256": "3f59682f0890887b457dc16bd76c8b815fc9d752cc92f5ec656f35b44ed7c793",
+            "label": "caught_public"
+          },
+          {
+            "site": "25:offset1",
+            "code_sha256": "50ea4dfafde6c5c530da5e414b06f244e24ace89127b0d52bdb241709f2c325f",
+            "label": "caught_public"
+          },
+          {
+            "site": "42:offset-1",
+            "code_sha256": "81e4cb9ab7c21dec36f4ec2b528f9e74ff8a47e33c14443d2a5f9ba11f8d737f",
+            "label": "caught_public"
+          },
+          {
+            "site": "42:offset1",
+            "code_sha256": "909198b8716c200e24a07ee704d74442cf212247ca9101ea966ac4545c9487c5",
+            "label": "caught_public"
+          },
+          {
+            "site": "44:bisect",
+            "code_sha256": "f324feee00fc160cd2a7a2e764365cbadb2754718918936acf9a09ec52167215",
+            "label": "caught_public"
+          }
+        ]
+      },
+      {
+        "task": "abc324_a",
+        "original_sha256": "f35e0ccd8726a200e06673d3e9c575712cd9dfa994a57e0390f8bdf03c5f4549",
+        "private_groups": 12,
+        "public_groups": 3,
+        "generated_distinct": 176,
+        "control_false_alarms": 0,
+        "variants": [
+          {
+            "site": "28:comparison",
+            "code_sha256": "576ca7cd8bfb9c604b40df94ba398069f43c6c61570d1ae7acc10b15a95494cc",
+            "label": "caught_public"
+          },
+          {
+            "site": "29:omit_first",
+            "code_sha256": "46fcd21a1da6844bb3c9395b53d27e57d9aa84ac2ef8d6edafebb5ffd06bc018",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "29:omit_last",
+            "code_sha256": "00fe76dc7a6390db57acf34e72fcefba43e5b1866a43391c9ef93b31ed388187",
+            "label": "hidden_failure_after_public_pass",
+            "arms": {
+              "A": {
+                "detect": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "repair": "not_triggered",
+                "hypotheses": 0
+              },
+              "B": {
+                "detect": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  false,
+                  false,
+                  true,
+                  false,
+                  false,
+                  false
+                ],
+                "repair": "not_triggered",
+                "hypotheses": 0
+              },
+              "C": {
+                "detect": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "repair": "pass_hidden",
+                "hypotheses": 2,
+                "patch": "29:restore_iter",
+                "selected_sha256": "43aac63a57358e028b91ad4b3ab0caf43fdea697c374ce47a257d452f6246e5d"
+              },
+              "D": {
+                "detect": [
+                  false,
+                  false,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  false,
+                  true,
+                  true
+                ],
+                "repair": "not_triggered",
+                "hypotheses": 0
+              }
+            }
+          },
+          {
+            "site": "49:offset1",
+            "code_sha256": "d114660bb3b4b47d1485b945c2a62479ba09aae8fbdde33a7d0085d60241d346",
+            "label": "passes_archived_hidden"
+          }
+        ]
+      },
+      {
+        "task": "abc327_c",
+        "original_sha256": "45a91b63542a7515db09adc1772818368cea2747bf386478034ed29ba1447735",
+        "private_groups": 12,
+        "public_groups": 3,
+        "generated_distinct": 186,
+        "control_false_alarms": 0,
+        "variants": [
+          {
+            "site": "5:omit_first",
+            "code_sha256": "3167c73bbd75469748ba337c56bea237d3cb577790a464c7ecb15bb8d96657d8",
+            "label": "caught_public"
+          },
+          {
+            "site": "5:omit_last",
+            "code_sha256": "1d70c086c244c44da5bf4d8843551436e1e6e600358c1d501a2ce5b0c66bdbbb",
+            "label": "caught_public"
+          },
+          {
+            "site": "6:omit_first",
+            "code_sha256": "5f52350601642da2dcba4fe3f8b5fa3b97cc6cf9a13d2a86add08b5c7a258ac6",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "6:omit_last",
+            "code_sha256": "24df9b9048e66a5bfc1970fdbbd68f51096f0d92c7829e66c97da1f3e0080fac",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "7:omit_first",
+            "code_sha256": "3440c2406854ff070c44b693e4836ccd6fcee6a0b926ed73e0938c8f66d5d8bb",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "7:omit_last",
+            "code_sha256": "a110e201cfb537cae093effeb94323f7c76cd41231527c15da7cf0f66f95ba6e",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "8:omit_first",
+            "code_sha256": "7b49260ff0c21e5e5e259c0909859262d6d89ea64847c7aa882156f9958f411b",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "8:omit_last",
+            "code_sha256": "6ab90251b457d09c46e3e3b09e3da02b26f9bb3a201dc33533c74c7f23b5956a",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "10:comparison",
+            "code_sha256": "12d4098cdb03aa0001f28ce71262b037d0c00a68fdb3ce42e1ac6a40546e3c0a",
+            "label": "caught_public"
+          },
+          {
+            "site": "27:omit_first",
+            "code_sha256": "616c3d45fae981909a406d83e7a2a93ac8504cc11a6d19ee438137ab7373c459",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "27:omit_last",
+            "code_sha256": "65ab76c9e67b1ac595bfdac9c1aac5c14b07fadcdc3f66eba324971bd7e2eb61",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "37:offset-1",
+            "code_sha256": "74fe2a214eedce0700557dfd12c4b3de22455bf8e0af8f60ced556cfbb795745",
+            "label": "caught_public"
+          },
+          {
+            "site": "37:offset1",
+            "code_sha256": "bedd9df83614a3e87c786f163ec0762494f90a560ab73f88c0b4a5bc4bcb04d6",
+            "label": "caught_public"
+          },
+          {
+            "site": "43:offset-1",
+            "code_sha256": "07973635b540a01b60a3795acb66049cd20fdc6fafef9bece197e3f9000ee33f",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "43:offset1",
+            "code_sha256": "737e5f60d82c1d020e2caa8a7a63ab5ff5a4cdc5da454bd6605cdec7b5b6cb0e",
+            "label": "caught_public"
+          },
+          {
+            "site": "44:comparison",
+            "code_sha256": "79d112383b81521161f129f3eb8b2163da78f9e417b8b3a05040412c74a582cf",
+            "label": "caught_public"
+          },
+          {
+            "site": "49:offset-1",
+            "code_sha256": "0e96d39503da4aff7dd98fea0f5262a0778ad13caed27c567992a963501361cc",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "49:offset1",
+            "code_sha256": "83fbe0cf1db8563f637a7ce3b3e7167a3616a6b6c45b76924b6b43b288878ac9",
+            "label": "caught_public"
+          },
+          {
+            "site": "52:comparison",
+            "code_sha256": "ab3a0e996fea55f7248dc8bc1c5a3e47e9e6b7efc238e990d4fe51f8ffc32714",
+            "label": "caught_public"
+          },
+          {
+            "site": "57:offset-1",
+            "code_sha256": "00803c3bb982c8e784cd2dcd09123d2c28875ba0ff2d69ca6c6303bcc7ce5e7f",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "57:offset1",
+            "code_sha256": "ddb3d449237f4e0e98992d355f6cbd967cdc4cc41429bb868bdb1c5c7b7ef91e",
+            "label": "caught_public"
+          },
+          {
+            "site": "61:omit_first",
+            "code_sha256": "0bf41eea2f39575a14f5e866470e9e73bd9cf64f9854537e6204fa74b72fcb54",
+            "label": "caught_public"
+          },
+          {
+            "site": "61:omit_last",
+            "code_sha256": "df295353ea3d4b23b986ff49784836f744a80ac34b3cb689f9f7172d96a3703b",
+            "label": "caught_public"
+          },
+          {
+            "site": "81:omit_first",
+            "code_sha256": "2ab0e208c9401d4516ca8717f4d925ee41df28e56a5f62642fd4348cb8bbf765",
+            "label": "caught_public"
+          },
+          {
+            "site": "81:omit_last",
+            "code_sha256": "8c2379271b71acb7016b9cb5c04d4b0e735605dc7f00c99712df662de64ad4d2",
+            "label": "caught_public"
+          },
+          {
+            "site": "89:offset-1",
+            "code_sha256": "daa6234499881fbbdddcaa49c0e5e75e9dfd20a8f465f8b66c9fbecbbd2665d4",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "89:offset1",
+            "code_sha256": "39870b0d576e27f411c242f64982aa3817692168c07c57bfc0b85c601c89979e",
+            "label": "caught_public"
+          },
+          {
+            "site": "94:omit_first",
+            "code_sha256": "77b2258a7bfaae149ed8ee8040d316e09e38a221e44d6480796253a95438dd53",
+            "label": "caught_public"
+          },
+          {
+            "site": "94:omit_last",
+            "code_sha256": "a79e3005cc517af0f7e96966963c16a9724f43876fde5d20cb2ec45c6d0d6a40",
+            "label": "caught_public"
+          },
+          {
+            "site": "95:comparison",
+            "code_sha256": "1bc1c7e6df02413186d150fb46b93c442f9142e1a66ec9a2ff801269bc7f3997",
+            "label": "caught_public"
+          },
+          {
+            "site": "129:offset-1",
+            "code_sha256": "396701acc38515423b5c877dea2a59251c9d013f57f8a35c352a514705e2365d",
+            "label": "caught_public"
+          },
+          {
+            "site": "129:offset1",
+            "code_sha256": "8c1b720b16e70217a1d7116f42ffe4fb04eda9940ddb02f330f4e95e58744c01",
+            "label": "caught_public"
+          },
+          {
+            "site": "147:offset-1",
+            "code_sha256": "5b2a9918c3cf98bdf3d36f1a1a4593b6315abf9fbb1e7a3e45d8ce0c4e08fccd",
+            "label": "caught_public"
+          },
+          {
+            "site": "147:offset1",
+            "code_sha256": "62425bdaaf67ba4720752ae45fcb9cba078fe69c3580a7fb2b7aebbb0112c3c4",
+            "label": "caught_public"
+          },
+          {
+            "site": "148:offset-1",
+            "code_sha256": "d5146d23f83cd89977caf61e60f8d244762700edd218fffe6315036f9e34e2cf",
+            "label": "caught_public"
+          },
+          {
+            "site": "148:offset1",
+            "code_sha256": "fb95559620b3e82bbf70a359387b8a8cfe4a7da35fac2a78b7cd030686b6f760",
+            "label": "caught_public"
+          },
+          {
+            "site": "156:offset-1",
+            "code_sha256": "679a8da1892e9820a9be10a32ad8b48228c514b5ef5d1359f11d212cf90c1ddd",
+            "label": "caught_public"
+          },
+          {
+            "site": "156:offset1",
+            "code_sha256": "6b2bdbbea0aa82328905cc4df27dc49ba82d4b54ff92b4d95466e5e5de872741",
+            "label": "caught_public"
+          },
+          {
+            "site": "161:offset-1",
+            "code_sha256": "a672d0197dda9f935a9e8d179202791e9555ff5029b8f3f1184f2cbe8b26abd7",
+            "label": "caught_public"
+          },
+          {
+            "site": "161:offset1",
+            "code_sha256": "ecc64ab268a290f478617ba95d3bdf74ecf572d4d41a9f23d98cfa3150a57226",
+            "label": "caught_public"
+          },
+          {
+            "site": "162:offset-1",
+            "code_sha256": "f0ff18c90229fdafda4576c20e0b5e1d9d3e68226f48c150f1dd4228ff8f23c6",
+            "label": "caught_public"
+          },
+          {
+            "site": "162:offset1",
+            "code_sha256": "c9f862a59f721d413224fbd88bfb1177684d84c685b0f483490ad04a126ac1c9",
+            "label": "caught_public"
+          },
+          {
+            "site": "167:offset-1",
+            "code_sha256": "e61ac0073f747632b6aaf3c728ab491413faaa2055e1e12fc24713c01db58f84",
+            "label": "caught_public"
+          },
+          {
+            "site": "167:offset1",
+            "code_sha256": "fbb9ad4fb46fa8545461557ca932043e969eba50c10cdd6ac134eb670a946e32",
+            "label": "caught_public"
+          },
+          {
+            "site": "191:offset-1",
+            "code_sha256": "4cb7abdd745fbcae504624cc9d604d6a438fb2643562a939a64e4a721b441c39",
+            "label": "caught_public"
+          },
+          {
+            "site": "191:offset1",
+            "code_sha256": "af25c141f53d0ce262135f1e4fa57f014146ae69ab0a8e6f1ebda0e3b9d8d337",
+            "label": "caught_public"
+          },
+          {
+            "site": "192:offset-1",
+            "code_sha256": "49d6fe889462333c1e2e41d2134818d14217f972178d98d95b00e78f64801121",
+            "label": "caught_public"
+          },
+          {
+            "site": "192:offset1",
+            "code_sha256": "513b9a2c3f27ad62521181daa7e2bb70f33000840a97ada39402ebdb2d882dfd",
+            "label": "caught_public"
+          },
+          {
+            "site": "215:offset-1",
+            "code_sha256": "4112a9e31dd607e42a5718b47f00c38e8f74299dff39c000d0bb33183f6ae48d",
+            "label": "hidden_failure_after_public_pass",
+            "arms": {
+              "A": {
+                "detect": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "repair": "not_triggered",
+                "hypotheses": 0
+              },
+              "B": {
+                "detect": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "repair": "not_triggered",
+                "hypotheses": 0
+              },
+              "C": {
+                "detect": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "repair": "not_triggered",
+                "hypotheses": 0
+              },
+              "D": {
+                "detect": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "repair": "not_triggered",
+                "hypotheses": 0
+              }
+            }
+          },
+          {
+            "site": "215:offset1",
+            "code_sha256": "758ad00ed23e456695b4b0cb4e75340fd9418579cb1300a6fb9b26478dde6403",
+            "label": "caught_public"
+          },
+          {
+            "site": "219:offset-1",
+            "code_sha256": "1b2e95b672010151d1a63d1b0b25f999d514dc07d49fc6385a86fd74620c57e0",
+            "label": "caught_public"
+          },
+          {
+            "site": "219:offset1",
+            "code_sha256": "0f6d71c3f0be8e0445a76dcccf736255b4a3c40d250905025a9b621087a52e72",
+            "label": "caught_public"
+          }
+        ]
+      },
+      {
+        "task": "abc328_b",
+        "original_sha256": "61eabd822b7f5f7628d57edbfe974177c4780c2c1a46c1b30339124c2741e4fe",
+        "private_groups": 12,
+        "public_groups": 3,
+        "generated_distinct": 115,
+        "control_false_alarms": 0,
+        "variants": [
+          {
+            "site": "12:omit_first",
+            "code_sha256": "c62d43fc0998f8dfe07800752edf7e5a88925aa115aabffeb3c679715cb63ea6",
+            "label": "caught_public"
+          },
+          {
+            "site": "12:omit_last",
+            "code_sha256": "af1195ab61f9c5aa9482ed5f48b8e2b0190b6f70d3204ec1354eca5f76f1f0a8",
+            "label": "hidden_failure_after_public_pass",
+            "arms": {
+              "A": {
+                "detect": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "repair": "not_triggered",
+                "hypotheses": 0
+              },
+              "B": {
+                "detect": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "repair": "pass_hidden",
+                "hypotheses": 1,
+                "patch": "12:restore_iter",
+                "selected_sha256": "f93085c223eea1b227e882d2ded788d7f0aeefd5ed8fc034be891aecec55491e"
+              },
+              "C": {
+                "detect": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "repair": "pass_hidden",
+                "hypotheses": 1,
+                "patch": "12:restore_iter",
+                "selected_sha256": "f93085c223eea1b227e882d2ded788d7f0aeefd5ed8fc034be891aecec55491e"
+              },
+              "D": {
+                "detect": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "repair": "pass_hidden",
+                "hypotheses": 1,
+                "patch": "12:restore_iter",
+                "selected_sha256": "f93085c223eea1b227e882d2ded788d7f0aeefd5ed8fc034be891aecec55491e"
+              }
+            }
+          },
+          {
+            "site": "14:comparison",
+            "code_sha256": "18843226476b8acedca3cc4a540b1dcc9ce8d4192a7202b2cfca2e1c5eb6e664",
+            "label": "caught_public"
+          },
+          {
+            "site": "27:offset1",
+            "code_sha256": "54d64dab55809957b0b6ba9cfc569da0ca8c2baf11e0d38463d1ba4e01bffe77",
+            "label": "caught_public"
+          },
+          {
+            "site": "30:omit_first",
+            "code_sha256": "334d50419a343a2c4ccf2959d5680c1fd02887eadb6bac77e744476cd6aeb9f9",
+            "label": "caught_public"
+          },
+          {
+            "site": "30:omit_last",
+            "code_sha256": "c9062567b303312fb682e89c7114b2eabdf3420077103add716e516109c0c898",
+            "label": "hidden_failure_after_public_pass",
+            "arms": {
+              "A": {
+                "detect": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "repair": "not_triggered",
+                "hypotheses": 0
+              },
+              "B": {
+                "detect": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "repair": "pass_hidden",
+                "hypotheses": 5,
+                "patch": "30:restore_iter",
+                "selected_sha256": "f93085c223eea1b227e882d2ded788d7f0aeefd5ed8fc034be891aecec55491e"
+              },
+              "C": {
+                "detect": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "repair": "pass_hidden",
+                "hypotheses": 5,
+                "patch": "30:restore_iter",
+                "selected_sha256": "f93085c223eea1b227e882d2ded788d7f0aeefd5ed8fc034be891aecec55491e"
+              },
+              "D": {
+                "detect": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  false
+                ],
+                "repair": "pass_hidden",
+                "hypotheses": 5,
+                "patch": "30:restore_iter",
+                "selected_sha256": "f93085c223eea1b227e882d2ded788d7f0aeefd5ed8fc034be891aecec55491e"
+              }
+            }
+          },
+          {
+            "site": "51:offset-1",
+            "code_sha256": "e39f0eb0f3df2315a85cf35db98598078f9c240e87b2e3117bbefb1abb502f6a",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "51:offset1",
+            "code_sha256": "c955ed1f20710679f60f4452a8913191f150044e1c14846c2a59b215115f43e1",
+            "label": "caught_public"
+          },
+          {
+            "site": "65:comparison",
+            "code_sha256": "b9ad139b180adbc8ea30def2b2117a3f9b2e8d131f9d27af107597815ec5879b",
+            "label": "caught_public"
+          },
+          {
+            "site": "66:omit_first",
+            "code_sha256": "adba4ecefc0612eb184abb1c71dfdf2d7542929e58effe3e9da8cfb71fdca53b",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "66:omit_last",
+            "code_sha256": "bdc54cb72c36166b1ee8d855839e546f7f1af5405f3387d5a9540d637e19bcfe",
+            "label": "caught_public"
+          },
+          {
+            "site": "76:offset-1",
+            "code_sha256": "ae3d1aa56517386717d0ac6ad083c2a848a132fcd2fb50be91592dd84fac0fbf",
+            "label": "hidden_failure_after_public_pass",
+            "arms": {
+              "A": {
+                "detect": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "repair": "not_triggered",
+                "hypotheses": 0
+              },
+              "B": {
+                "detect": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "repair": "pass_hidden",
+                "hypotheses": 12,
+                "patch": "76:offset1",
+                "selected_sha256": "f93085c223eea1b227e882d2ded788d7f0aeefd5ed8fc034be891aecec55491e"
+              },
+              "C": {
+                "detect": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "repair": "pass_hidden",
+                "hypotheses": 12,
+                "patch": "76:offset1",
+                "selected_sha256": "f93085c223eea1b227e882d2ded788d7f0aeefd5ed8fc034be891aecec55491e"
+              },
+              "D": {
+                "detect": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "repair": "pass_hidden",
+                "hypotheses": 12,
+                "patch": "76:offset1",
+                "selected_sha256": "f93085c223eea1b227e882d2ded788d7f0aeefd5ed8fc034be891aecec55491e"
+              }
+            }
+          },
+          {
+            "site": "76:offset1",
+            "code_sha256": "1c03dbf545604d79a675cc478553d8de6bb7b046fd14d849cfc90df39b85bf00",
+            "label": "caught_public"
+          },
+          {
+            "site": "79:offset-1",
+            "code_sha256": "a125f1c84cca168a0e4de549a5294ca34bbf3173e0aeb1610392c747ab76ae01",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "79:offset1",
+            "code_sha256": "fc8c65fb0aed50ad695c25ca0fdac6ed483871cb3697ff5ad1bc56c2ef94c3cd",
+            "label": "caught_public"
+          },
+          {
+            "site": "103:offset-1",
+            "code_sha256": "32fdaa243173f26840d5cfc85235ea80073c243d2318b994a8c38fb04e1b06d4",
+            "label": "hidden_failure_after_public_pass",
+            "arms": {
+              "A": {
+                "detect": [
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false,
+                  false
+                ],
+                "repair": "not_triggered",
+                "hypotheses": 0
+              },
+              "B": {
+                "detect": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "repair": "pass_hidden",
+                "hypotheses": 16,
+                "patch": "103:offset1",
+                "selected_sha256": "f93085c223eea1b227e882d2ded788d7f0aeefd5ed8fc034be891aecec55491e"
+              },
+              "C": {
+                "detect": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "repair": "pass_hidden",
+                "hypotheses": 16,
+                "patch": "103:offset1",
+                "selected_sha256": "f93085c223eea1b227e882d2ded788d7f0aeefd5ed8fc034be891aecec55491e"
+              },
+              "D": {
+                "detect": [
+                  true,
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  false,
+                  true,
+                  true,
+                  false,
+                  false,
+                  false,
+                  true,
+                  true,
+                  true,
+                  false,
+                  false,
+                  true,
+                  true,
+                  false
+                ],
+                "repair": "pass_hidden",
+                "hypotheses": 16,
+                "patch": "103:offset1",
+                "selected_sha256": "f93085c223eea1b227e882d2ded788d7f0aeefd5ed8fc034be891aecec55491e"
+              }
+            }
+          },
+          {
+            "site": "103:offset1",
+            "code_sha256": "595e8c5c9b4db5383fe02f2182fed760f95461905888b095596b924adc6f0f2b",
+            "label": "caught_public"
+          },
+          {
+            "site": "109:offset-1",
+            "code_sha256": "ff21e1863a1d72d63037f734f006681af86872dd164e00fef0ae1c8da50035f3",
+            "label": "caught_public"
+          },
+          {
+            "site": "109:offset1",
+            "code_sha256": "08511c30f2e1cb03031c2d0e27534be37512f13a031209131ba147fced800100",
+            "label": "caught_public"
+          },
+          {
+            "site": "112:offset1",
+            "code_sha256": "235cae2e66c4634508d5cbf419cf655f54951f79a7726d1445714de07681437d",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "130:offset-1",
+            "code_sha256": "5dc6428d76597edb36cb27edb5c0af7903c2799a25402efb654448e3f05ed575",
+            "label": "caught_public"
+          },
+          {
+            "site": "130:offset1",
+            "code_sha256": "5f7ae8b34c9540f57e4a90dd2a7bc4df2a34a9e29de5ec3d72b68ba051df7938",
+            "label": "caught_public"
+          }
+        ]
+      },
+      {
+        "task": "abc330_a",
+        "original_sha256": "edce0bd93d743d5a25230ee561a684dcda9601b2ade741bffb9eedd672fff5bc",
+        "private_groups": 12,
+        "public_groups": 3,
+        "generated_distinct": 191,
+        "control_false_alarms": 0,
+        "variants": [
+          {
+            "site": "38:offset1",
+            "code_sha256": "378930d1f3430d678313c56810ac4a2be462cea85c11821db5f897ec5651cbda",
+            "label": "passes_archived_hidden"
+          },
+          {
+            "site": "42:offset-1",
+            "code_sha256": "bc103a5dbb9ea0e63dde7ebb8bd5bea2ed0fe8400bda3cd8d9c9961f524575b5",
+            "label": "caught_public"
+          },
+          {
+            "site": "42:offset1",
+            "code_sha256": "2fd64fbdf8dec246fc2d959efc8fc1e7a0a700968b0b4f89cea656de48511ed3",
+            "label": "caught_public"
+          },
+          {
+            "site": "49:offset-1",
+            "code_sha256": "e31503d536df76b804cbbddef40395d270428c08ad5eefa4fd42b1f1ba5414d8",
+            "label": "caught_public"
+          },
+          {
+            "site": "49:offset1",
+            "code_sha256": "3a4e5841c69bbf6cb708eb8d8d1236d0848d2c7124d3150700b8e37dea6ceeb1",
+            "label": "caught_public"
+          },
+          {
+            "site": "50:omit_first",
+            "code_sha256": "028b64b7d41120b780d33ae173ff3d6ff2f1377973db754106d13e10223abe39",
+            "label": "caught_public"
+          },
+          {
+            "site": "50:omit_last",
+            "code_sha256": "8bd8d0d5ed0047700cd75792d32298b8409f6f2958202d5005c71dec17f2503e",
+            "label": "caught_public"
+          },
+          {
+            "site": "61:comparison",
+            "code_sha256": "5115f1cabc6eadb633696a0b4af59b690cefc5be0ad5a4e56fde9aa13300550d",
+            "label": "caught_public"
+          }
+        ]
+      }
+    ],
+    "completed_utc": "2026-11-27T17:45:33.515068+00:00"
+  },
+  "follow_up": {
+    "phase": "post_hoc_not_in_primary_comparison",
+    "program_sha256": "4112a9e31dd607e42a5718b47f00c38e8f74299dff39c000d0bb33183f6ae48d",
+    "site": "215:offset-1",
+    "base_actual": [
+      "Yes"
+    ],
+    "counts": {
+      "single_swap": {
+        "n": 9,
+        "control_pass": 9,
+        "detected": 7
+      },
+      "all_permutations": {
+        "n": 216,
+        "control_pass": 216,
+        "detected": 192
+      }
+    },
+    "first_example": {
+      "swap_1based": [
+        1,
+        3
+      ],
+      "expected": "Yes",
+      "observed": [
+        "No"
+      ]
+    },
+    "bounded_repair": {
+      "original_order": {
+        "attempted": 16,
+        "outcome": "no_candidate"
+      },
+      "column_index_first": {
+        "attempted": 2,
+        "outcome": "pass_hidden",
+        "patch": "215:offset1",
+        "private_pass": 12,
+        "private_total": 12,
+        "patch_sha256": "6e26c806c9859ceda901279d9e503cc6388ecf822d26cff6328261b0bd8ce54b"
+      }
+    }
+  }
+}

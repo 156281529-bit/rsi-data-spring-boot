@@ -26,4 +26,8 @@ python start-cases.py
 
 三轮独立重启后，Edge 的 `/cases` 页面均通过 10/10。三轮的 30 个独立调用号、实际输出与上游提交号见 [复测回执](case-workbench/verification.json)。
 
+## 补充研究
+
+[经验分层选例与数独漏检追查](analysis/transfer-study/README.md)提供实验说明、选例协议、逐种子回执与汇总脚本。该研究目录可独立查阅和复核。
+
 前端项目见 [rsi-data-platform](https://github.com/156281529-bit/rsi-data-platform)。课程源仓库见 [ymxiong/rsi-data-spring-boot](https://github.com/ymxiong/rsi-data-spring-boot/tree/58051d9b7e679e9730e0a431fc5229cc01f972dd)。

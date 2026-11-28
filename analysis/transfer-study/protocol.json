@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "questions": [
+    "abc322_c",
+    "abc324_a",
+    "abc327_c",
+    "abc328_b",
+    "abc330_a"
+  ],
+  "selection": "Five non-training archived tasks with directly checkable bounded generators and accepted vanilla programs. Purposive, not a blind sample of all tasks.",
+  "data_sha256": "7d5d1fc079ae6f5d7edba68912a200b781b4d30e7ac636817b70204726806f1f",
+  "training_examples": [
+    "arc186_d: terminal boundary and small instances",
+    "arc186_e: equal versus distinct adjacent values",
+    "abc382_g: crossing a boundary by one step"
+  ],
+  "policies": {
+    "A": "public examples only",
+    "B": "public + four uniformly sampled pool entries",
+    "D": "public + four greedy token-sequence diversity entries; first random",
+    "C": "public + one random entry from each of ordinary / minimum-or-equal / one-change / terminal"
+  },
+  "pool": "per task and seed: 16 ordinary entries and 3 directed entries, one per directed family; duplicate input identifiers allowed; count four draws as the budget",
+  "seeds": [
+    71100,
+    71101,
+    71102,
+    71103,
+    71104,
+    71105,
+    71106,
+    71107,
+    71108,
+    71109,
+    71110,
+    71111,
+    71112,
+    71113,
+    71114,
+    71115,
+    71116,
+    71117,
+    71118,
+    71119
+  ],
+  "primary": "detect a mutant that passes all public samples but fails at least one untouched archived hidden group; measured per paired program-seed. Distinct task, variant and repeated seed counts separately.",
+  "mutants": "All unique single AST changes at for-loop/comprehension iterables (omit first or last), comparison operators (one alternative), integer constants (plus/minus one excluding negatives for zero), and bisect_left/right swaps. No bug-specific filtering; deduplicate by AST; generated variants are not historic natural failures.",
+  "repair": "For the first registered seed only, for every public-surviving, hidden-failing variant and each policy, try a bounded syntactic neighborhood in fixed order only when its visible suite detects failure. Up to 16 hypotheses, choose first passing visible evidence. Only one final candidate is scored on hidden data. Delta search can undo injected edits; no LLM training or inference.",
+  "controls": "Every unchanged archived candidate must match all public, generated and hidden groups. Verify the independent generator on official public examples where supported. Record false positives against these five controls.",
+  "interpretation": "Mechanistic pilot. No claims about unseen LLM-generated repairs, human minutes, or prospective independent evaluation. Hidden outputs must not influence generation, repair selection, seeds or test budgets."
+}
