@@ -1,0 +1,79 @@
+{
+  "id": "@week4.cases/CASE_10",
+  "name": "CASE_10",
+  "type": "flow",
+  "title": "案例 10 · arc195_d",
+  "params": [],
+  "results": [
+    {
+      "name": "result",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "RUN",
+      "type": "event",
+      "reference": "WEEK4_RUN_CASE_10",
+      "params": [],
+      "results": [
+        {
+          "name": "result",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "RUN"
+    },
+    {
+      "source": "RUN",
+      "target": "end"
+    }
+  ],
+  "case_definition": {
+    "case_id": 10,
+    "task_id": "arc195_d",
+    "title": "案例 10 · arc195_d",
+    "input": "1\n3\n1 2 1\n",
+    "expected": "3",
+    "previous_output": "2",
+    "adjustment": "以未交换或交换末尾相邻元素为状态，计算交换次数与最终连续段数。",
+    "why": "旧程序只统计某值出现的段数就扣减成本，忽略了移动距离。1 2 1 至少需要三步。",
+    "limitation": "",
+    "input_source": "原题公开样例或独立手算反例",
+    "human_role": "负责人确认固定判题→公开观测→匹配经验→修订一次→复核的结构；算法候选由 AI 辅助准备。",
+    "formal_history": {
+      "before_passed": 1,
+      "before_reached": 2,
+      "after_passed": 2,
+      "after_total": 2,
+      "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组"
+    },
+    "schema": "ten-case-backend-v1",
+    "programs": {
+      "before": "solutions/before/arc195_d.py",
+      "after": "solutions/after/arc195_d.py"
+    },
+    "sha256": {
+      "before": "3e37c2f66a721958509b21d6f820012866186cbc89850212437104567519cf1f",
+      "after": "2ff84a075a845b396e8fa1b000819472f85ba399f2b85ada17e95655deb3d611"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 6
+    }
+  }
+}

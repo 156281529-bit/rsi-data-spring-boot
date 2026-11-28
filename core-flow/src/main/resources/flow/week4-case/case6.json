@@ -1,0 +1,79 @@
+{
+  "id": "@week4.cases/CASE_6",
+  "name": "CASE_6",
+  "type": "flow",
+  "title": "案例 6 · arc186_d",
+  "params": [],
+  "results": [
+    {
+      "name": "result",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "RUN",
+      "type": "event",
+      "reference": "WEEK4_RUN_CASE_6",
+      "params": [],
+      "results": [
+        {
+          "name": "result",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "RUN"
+    },
+    {
+      "source": "RUN",
+      "target": "end"
+    }
+  ],
+  "case_definition": {
+    "case_id": 6,
+    "task_id": "arc186_d",
+    "title": "案例 6 · arc186_d",
+    "input": "3\n2 1 2\n",
+    "expected": "2",
+    "previous_output": "3",
+    "adjustment": "保留既有组合计数，只在最后尚余一个槽位时允许放入叶子。",
+    "why": "基线在最后一位把部分多余待填子树也计为可结束，三项序列即可复现。",
+    "limitation": "",
+    "input_source": "原题公开样例或独立手算反例",
+    "human_role": "负责人确认固定判题→公开观测→匹配经验→修订一次→复核的结构；算法候选由 AI 辅助准备。",
+    "formal_history": {
+      "before_passed": 36,
+      "before_reached": 37,
+      "after_passed": 44,
+      "after_total": 44,
+      "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组"
+    },
+    "schema": "ten-case-backend-v1",
+    "programs": {
+      "before": "solutions/before/arc186_d.py",
+      "after": "solutions/after/arc186_d.py"
+    },
+    "sha256": {
+      "before": "f352e84f880e0662912f1c350b560b0fd826efe270367d3f254014477c902746",
+      "after": "4012677c180b8166f5e1da75c3d744e8f5e20736a4c0e041dc9be25f0505ce62"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 6
+    }
+  }
+}

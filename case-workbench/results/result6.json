@@ -1,0 +1,39 @@
+{
+  "limitation": "",
+  "before": "3",
+  "expected": "2",
+  "formal_history": {
+    "before_passed": 36,
+    "before_reached": 37,
+    "after_passed": 44,
+    "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组",
+    "after_total": 44
+  },
+  "why": "基线在最后一位把部分多余待填子树也计为可结束，三项序列即可复现。",
+  "task_id": "arc186_d",
+  "mode": "live_rsi_flow",
+  "input": "3\n2 1 2\n",
+  "trace": [
+    {
+      "output": "3",
+      "stage": "run_before"
+    },
+    {
+      "stage": "explain_adjustment",
+      "adjustment": "保留既有组合计数，只在最后尚余一个槽位时允许放入叶子。"
+    },
+    {
+      "output": "2",
+      "stage": "run_after"
+    },
+    {
+      "stage": "verify_expected",
+      "passed": true
+    }
+  ],
+  "invocation": "c4a4b0df-12ea-4d67-b20f-66df75be479d",
+  "case_id": 6,
+  "adjustment": "保留既有组合计数，只在最后尚余一个槽位时允许放入叶子。",
+  "after": "2",
+  "passed": true
+}

@@ -1,0 +1,79 @@
+{
+  "id": "@week4.cases/CASE_3",
+  "name": "CASE_3",
+  "type": "flow",
+  "title": "案例 3 · arc184_c",
+  "params": [],
+  "results": [
+    {
+      "name": "result",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "RUN",
+      "type": "event",
+      "reference": "WEEK4_RUN_CASE_3",
+      "params": [],
+      "results": [
+        {
+          "name": "result",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "RUN"
+    },
+    {
+      "source": "RUN",
+      "target": "end"
+    }
+  ],
+  "case_definition": {
+    "case_id": 3,
+    "task_id": "arc184_c",
+    "title": "案例 3 · arc184_c",
+    "input": "6\n0 2 3 5 7 8",
+    "expected": "4",
+    "previous_output": "5",
+    "adjustment": "按移位余数 mod 4 确定奇数位置，剩余偶数位置除二递归。",
+    "why": "基线仅按最低置位的位置奇偶判断山折，漏掉同层折痕交替的方向。",
+    "limitation": "",
+    "input_source": "原题公开样例或独立手算反例",
+    "human_role": "负责人确认固定判题→公开观测→匹配经验→修订一次→复核的结构；算法候选由 AI 辅助准备。",
+    "formal_history": {
+      "before_passed": 1,
+      "before_reached": 2,
+      "after_passed": 42,
+      "after_total": 42,
+      "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组"
+    },
+    "schema": "ten-case-backend-v1",
+    "programs": {
+      "before": "solutions/before/arc184_c.py",
+      "after": "solutions/after/arc184_c.py"
+    },
+    "sha256": {
+      "before": "41189b2e4e22101d705778b469e22e0b0267ecca6093c558362fc36f84e95c7c",
+      "after": "43771ef8153f37357319ac9ef93a0a9abcbaa5d1ac5b68fcced7cd4b23cb1e1d"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 6
+    }
+  }
+}

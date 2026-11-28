@@ -1,0 +1,79 @@
+{
+  "id": "@week4.cases/CASE_5",
+  "name": "CASE_5",
+  "type": "flow",
+  "title": "案例 5 · arc186_c",
+  "params": [],
+  "results": [
+    {
+      "name": "result",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "RUN",
+      "type": "event",
+      "reference": "WEEK4_RUN_CASE_5",
+      "params": [],
+      "results": [
+        {
+          "name": "result",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "RUN"
+    },
+    {
+      "source": "RUN",
+      "target": "end"
+    }
+  ],
+  "case_definition": {
+    "case_id": 5,
+    "task_id": "arc186_c",
+    "title": "案例 5 · arc186_c",
+    "input": "1\n2 2\n3 1\n9 8\n",
+    "expected": "0",
+    "previous_output": "1",
+    "adjustment": "降序扫描容量分界，堆维护前部最小购置成本，后部累加正收益。",
+    "why": "只对正的 V−P 排序会忽略无法兑现的 M−1 个最大容量箱子及其买入成本。",
+    "limitation": "",
+    "input_source": "原题公开样例或独立手算反例",
+    "human_role": "负责人确认固定判题→公开观测→匹配经验→修订一次→复核的结构；算法候选由 AI 辅助准备。",
+    "formal_history": {
+      "before_passed": 1,
+      "before_reached": 2,
+      "after_passed": 2,
+      "after_total": 2,
+      "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组"
+    },
+    "schema": "ten-case-backend-v1",
+    "programs": {
+      "before": "solutions/before/arc186_c.py",
+      "after": "solutions/after/arc186_c.py"
+    },
+    "sha256": {
+      "before": "c552f961cc3bc609fe70ac322a3bfe1a3d0f92483a7cc0b5f092128a500db4a8",
+      "after": "3f2707fa392a84159acf5a7ffc343d475e3bcde130715fe0c4ad4a063c1c4394"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 6
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "@week4.cases/CASE_7",
+  "name": "CASE_7",
+  "type": "flow",
+  "title": "案例 7 · arc186_e",
+  "params": [],
+  "results": [
+    {
+      "name": "result",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "RUN",
+      "type": "event",
+      "reference": "WEEK4_RUN_CASE_7",
+      "params": [],
+      "results": [
+        {
+          "name": "result",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "RUN"
+    },
+    {
+      "source": "RUN",
+      "target": "end"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "@week4.cases/CASE_4",
+  "name": "CASE_4",
+  "type": "flow",
+  "title": "案例 4 · abc376_g",
+  "params": [],
+  "results": [
+    {
+      "name": "result",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "RUN",
+      "type": "event",
+      "reference": "WEEK4_RUN_CASE_4",
+      "params": [],
+      "results": [
+        {
+          "name": "result",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "RUN"
+    },
+    {
+      "source": "RUN",
+      "target": "end"
+    }
+  ],
+  "case_definition": {
+    "case_id": 4,
+    "task_id": "abc376_g",
+    "title": "案例 4 · abc376_g",
+    "input": "1\n3\n0 0 1\n1 2 9\n",
+    "expected": "582309208",
+    "previous_output": "83187032",
+    "adjustment": "比较整个块的权重与长度之比，用堆选块，并向父块合并。",
+    "why": "只挑当前可取节点中权重最大的，会推迟解锁高权重子节点。",
+    "limitation": "",
+    "input_source": "原题公开样例或独立手算反例",
+    "human_role": "负责人确认固定判题→公开观测→匹配经验→修订一次→复核的结构；算法候选由 AI 辅助准备。",
+    "formal_history": {
+      "before_passed": 1,
+      "before_reached": 2,
+      "after_passed": 39,
+      "after_total": 39,
+      "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组"
+    },
+    "schema": "ten-case-backend-v1",
+    "programs": {
+      "before": "solutions/before/abc376_g.py",
+      "after": "solutions/after/abc376_g.py"
+    },
+    "sha256": {
+      "before": "fb46f9c677e9fdadbacb2173883f32f61d6315d4ed854e3eca799cd46a508d41",
+      "after": "341ff621311f97e12b96b728c2d68109ce802bd1678375d7005f741689bab52a"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 6
+    }
+  }
+}

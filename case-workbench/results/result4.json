@@ -1,0 +1,39 @@
+{
+  "limitation": "",
+  "before": "83187032",
+  "expected": "582309208",
+  "formal_history": {
+    "before_passed": 1,
+    "before_reached": 2,
+    "after_passed": 39,
+    "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组",
+    "after_total": 39
+  },
+  "why": "只挑当前可取节点中权重最大的，会推迟解锁高权重子节点。",
+  "task_id": "abc376_g",
+  "mode": "live_rsi_flow",
+  "input": "1\n3\n0 0 1\n1 2 9\n",
+  "trace": [
+    {
+      "output": "83187032",
+      "stage": "run_before"
+    },
+    {
+      "stage": "explain_adjustment",
+      "adjustment": "比较整个块的权重与长度之比，用堆选块，并向父块合并。"
+    },
+    {
+      "output": "582309208",
+      "stage": "run_after"
+    },
+    {
+      "stage": "verify_expected",
+      "passed": true
+    }
+  ],
+  "invocation": "2a3a099b-c026-4473-9be6-2584f1cb1005",
+  "case_id": 4,
+  "adjustment": "比较整个块的权重与长度之比，用堆选块，并向父块合并。",
+  "after": "582309208",
+  "passed": true
+}

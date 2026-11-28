@@ -1,0 +1,79 @@
+{
+  "id": "@week4.cases/CASE_2",
+  "name": "CASE_2",
+  "type": "flow",
+  "title": "案例 2 · abc324_f",
+  "params": [],
+  "results": [
+    {
+      "name": "result",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "RUN",
+      "type": "event",
+      "reference": "WEEK4_RUN_CASE_2",
+      "params": [],
+      "results": [
+        {
+          "name": "result",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "RUN"
+    },
+    {
+      "source": "RUN",
+      "target": "end"
+    }
+  ],
+  "case_definition": {
+    "case_id": 2,
+    "task_id": "abc324_f",
+    "title": "案例 2 · abc324_f",
+    "input": "2 1\n1 2 8 3\n",
+    "expected": "2.6666666666666667",
+    "previous_output": "2.6666666666666670",
+    "adjustment": "将每轮 DAG 最长路比较写成整数差 Bq−Cp，用获胜路径的实际分数更新比率。",
+    "why": "原候选用浮点二分反复计算路径收益，大图的历史运行还出现过超时。",
+    "limitation": "原输出可能满足题面容差，本案例分析固定判题精确比较及输出精度。",
+    "input_source": "原题公开样例或独立手算反例",
+    "human_role": "负责人确认固定判题→公开观测→匹配经验→修订一次→复核的结构；算法候选由 AI 辅助准备。",
+    "formal_history": {
+      "before_passed": 6,
+      "before_reached": 7,
+      "after_passed": 15,
+      "after_total": 15,
+      "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组"
+    },
+    "schema": "ten-case-backend-v1",
+    "programs": {
+      "before": "solutions/before/abc324_f.py",
+      "after": "solutions/after/abc324_f.py"
+    },
+    "sha256": {
+      "before": "9d76fae26a729f481ae8e64ce6eb84bf37482cf12db3468664dd8de52a01f155",
+      "after": "afc4843dfbe4495299da27c3a7fb1af4aefa43d389466aa0f745051f4088cff9"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 6
+    }
+  }
+}

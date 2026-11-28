@@ -1,0 +1,39 @@
+{
+  "limitation": "",
+  "before": "2",
+  "expected": "3",
+  "formal_history": {
+    "before_passed": 1,
+    "before_reached": 2,
+    "after_passed": 2,
+    "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组",
+    "after_total": 2
+  },
+  "why": "旧程序只统计某值出现的段数就扣减成本，忽略了移动距离。1 2 1 至少需要三步。",
+  "task_id": "arc195_d",
+  "mode": "live_rsi_flow",
+  "input": "1\n3\n1 2 1\n",
+  "trace": [
+    {
+      "output": "2",
+      "stage": "run_before"
+    },
+    {
+      "stage": "explain_adjustment",
+      "adjustment": "以未交换或交换末尾相邻元素为状态，计算交换次数与最终连续段数。"
+    },
+    {
+      "output": "3",
+      "stage": "run_after"
+    },
+    {
+      "stage": "verify_expected",
+      "passed": true
+    }
+  ],
+  "invocation": "147ff518-bd70-4155-964e-6b48425da74d",
+  "case_id": 10,
+  "adjustment": "以未交换或交换末尾相邻元素为状态，计算交换次数与最终连续段数。",
+  "after": "3",
+  "passed": true
+}

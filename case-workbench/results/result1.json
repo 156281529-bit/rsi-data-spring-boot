@@ -1,0 +1,39 @@
+{
+  "limitation": "原输出可能满足题面容差，本案例分析固定判题精确比较及输出精度。",
+  "before": "0.6666666666666666",
+  "expected": "0.666666666666666666666666666667",
+  "formal_history": {
+    "before_passed": 0,
+    "before_reached": 1,
+    "after_passed": 15,
+    "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组",
+    "after_total": 15
+  },
+  "why": "基线在第一个样例把 2/3 输出为二进制浮点的短十进制表示。",
+  "task_id": "abc319_c",
+  "mode": "live_rsi_flow",
+  "input": "3 1 9\n2 5 6\n2 7 1\n",
+  "trace": [
+    {
+      "output": "0.6666666666666666",
+      "stage": "run_before"
+    },
+    {
+      "stage": "explain_adjustment",
+      "adjustment": "按已揭示格子的集合累加合法顺序，保留整数分子，最后做一次高精度除法。"
+    },
+    {
+      "output": "0.666666666666666666666666666667",
+      "stage": "run_after"
+    },
+    {
+      "stage": "verify_expected",
+      "passed": true
+    }
+  ],
+  "invocation": "7817365b-9033-451c-af64-ba681e83b79c",
+  "case_id": 1,
+  "adjustment": "按已揭示格子的集合累加合法顺序，保留整数分子，最后做一次高精度除法。",
+  "after": "0.666666666666666666666666666667",
+  "passed": true
+}

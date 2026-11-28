@@ -1,0 +1,79 @@
+{
+  "id": "@week4.cases/CASE_1",
+  "name": "CASE_1",
+  "type": "flow",
+  "title": "案例 1 · abc319_c",
+  "params": [],
+  "results": [
+    {
+      "name": "result",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "RUN",
+      "type": "event",
+      "reference": "WEEK4_RUN_CASE_1",
+      "params": [],
+      "results": [
+        {
+          "name": "result",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "RUN"
+    },
+    {
+      "source": "RUN",
+      "target": "end"
+    }
+  ],
+  "case_definition": {
+    "case_id": 1,
+    "task_id": "abc319_c",
+    "title": "案例 1 · abc319_c",
+    "input": "3 1 9\n2 5 6\n2 7 1\n",
+    "expected": "0.666666666666666666666666666667",
+    "previous_output": "0.6666666666666666",
+    "adjustment": "按已揭示格子的集合累加合法顺序，保留整数分子，最后做一次高精度除法。",
+    "why": "基线在第一个样例把 2/3 输出为二进制浮点的短十进制表示。",
+    "limitation": "原输出可能满足题面容差，本案例分析固定判题精确比较及输出精度。",
+    "input_source": "原题公开样例或独立手算反例",
+    "human_role": "负责人确认固定判题→公开观测→匹配经验→修订一次→复核的结构；算法候选由 AI 辅助准备。",
+    "formal_history": {
+      "before_passed": 0,
+      "before_reached": 1,
+      "after_passed": 15,
+      "after_total": 15,
+      "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组"
+    },
+    "schema": "ten-case-backend-v1",
+    "programs": {
+      "before": "solutions/before/abc319_c.py",
+      "after": "solutions/after/abc319_c.py"
+    },
+    "sha256": {
+      "before": "5dc417375d81502b7dc52483f5a08e03534a56ecaed8690cbb4fe29cece5ee0a",
+      "after": "9abd7ec58a09df90eff14df45f9eed017930629d29e2a193b50946688018fbd8"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 6
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "@week4.cases/CASE_7",
+  "name": "CASE_7",
+  "type": "flow",
+  "title": "案例 7 · arc186_e",
+  "params": [],
+  "results": [
+    {
+      "name": "result",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "RUN",
+      "type": "event",
+      "reference": "WEEK4_RUN_CASE_7",
+      "params": [],
+      "results": [
+        {
+          "name": "result",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "RUN"
+    },
+    {
+      "source": "RUN",
+      "target": "end"
+    }
+  ],
+  "case_definition": {
+    "case_id": 7,
+    "task_id": "arc186_e",
+    "title": "案例 7 · arc186_e",
+    "input": "400 3 9\n1 8 6",
+    "expected": "417833302",
+    "previous_output": "912271155",
+    "adjustment": "按第一次遇见目标字符切段，对相邻字符相等和不同分别建立转移。",
+    "why": "缺失子序列的计数忽略相邻目标字符是否相同，两个覆盖条件被混为一类。",
+    "limitation": "",
+    "input_source": "原题公开样例或独立手算反例",
+    "human_role": "负责人确认固定判题→公开观测→匹配经验→修订一次→复核的结构；算法候选由 AI 辅助准备。",
+    "formal_history": {
+      "before_passed": 1,
+      "before_reached": 2,
+      "after_passed": 44,
+      "after_total": 44,
+      "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组"
+    },
+    "schema": "ten-case-backend-v1",
+    "programs": {
+      "before": "solutions/before/arc186_e.py",
+      "after": "solutions/after/arc186_e.py"
+    },
+    "sha256": {
+      "before": "ed0cabf032588d361ed1edb667c667fde1dc510c7eb779833b427068be8ca6e5",
+      "after": "1a7b704a7504ff4e152f724db522b0e27b58da0ffd446e7e9d615b24cad3cba3"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 6
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "limitation": "",
+  "before": "5",
+  "expected": "4",
+  "formal_history": {
+    "before_passed": 1,
+    "before_reached": 2,
+    "after_passed": 42,
+    "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组",
+    "after_total": 42
+  },
+  "why": "基线仅按最低置位的位置奇偶判断山折，漏掉同层折痕交替的方向。",
+  "task_id": "arc184_c",
+  "mode": "live_rsi_flow",
+  "input": "6\n0 2 3 5 7 8",
+  "trace": [
+    {
+      "output": "5",
+      "stage": "run_before"
+    },
+    {
+      "stage": "explain_adjustment",
+      "adjustment": "按移位余数 mod 4 确定奇数位置，剩余偶数位置除二递归。"
+    },
+    {
+      "output": "4",
+      "stage": "run_after"
+    },
+    {
+      "stage": "verify_expected",
+      "passed": true
+    }
+  ],
+  "invocation": "37b6efc6-bdcc-4220-a801-877dd8b74d26",
+  "case_id": 3,
+  "adjustment": "按移位余数 mod 4 确定奇数位置，剩余偶数位置除二递归。",
+  "after": "4",
+  "passed": true
+}

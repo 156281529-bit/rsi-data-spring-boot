@@ -1,0 +1,39 @@
+{
+  "limitation": "原输出可能满足题面容差，本案例分析固定判题精确比较及输出精度。",
+  "before": "2.6666666666666670",
+  "expected": "2.6666666666666667",
+  "formal_history": {
+    "before_passed": 6,
+    "before_reached": 7,
+    "after_passed": 15,
+    "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组",
+    "after_total": 15
+  },
+  "why": "原候选用浮点二分反复计算路径收益，大图的历史运行还出现过超时。",
+  "task_id": "abc324_f",
+  "mode": "live_rsi_flow",
+  "input": "2 1\n1 2 8 3\n",
+  "trace": [
+    {
+      "output": "2.6666666666666670",
+      "stage": "run_before"
+    },
+    {
+      "stage": "explain_adjustment",
+      "adjustment": "将每轮 DAG 最长路比较写成整数差 Bq−Cp，用获胜路径的实际分数更新比率。"
+    },
+    {
+      "output": "2.6666666666666667",
+      "stage": "run_after"
+    },
+    {
+      "stage": "verify_expected",
+      "passed": true
+    }
+  ],
+  "invocation": "2cdf4b4f-7123-48fb-b66b-8af14da9642e",
+  "case_id": 2,
+  "adjustment": "将每轮 DAG 最长路比较写成整数差 Bq−Cp，用获胜路径的实际分数更新比率。",
+  "after": "2.6666666666666667",
+  "passed": true
+}

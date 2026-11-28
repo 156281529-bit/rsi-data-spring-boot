@@ -1,64 +1,57 @@
-# rsi-data-spring-boot
+# 我的后端项目 · rsi-data-spring-boot
 
-第四周任务 4.2 的独立后端项目，提交者 156281529-bit。
-本项目包含原 RSI-Flow 0.4.14 引擎、两个原生业务节点、流程定义、Spring HTTP 适配器及公开程序复现执行器。
+在提供的 ymxiong/rsi-flow-spring-boot 原模块结构中接入十条典型案例。
+保留 core-flow、core-web、core-starter 等原工程模块，案例通过原 FlowEngineController 和 FlowEngineService 执行。
+前端项目 https://github.com/156281529-bit/rsi-data-platform 。
 
-## 配套项目
+## 十条验收材料
 
-- 前端项目 https://github.com/156281529-bit/rsi-data-platform
-- 完整实验成果及十四道正式修复证据 https://github.com/156281529-bit/evoagentbench-qwen35plus/tree/main/week4-2
-- 前端编排框架沿用原 visual-core 0.3.12，实现未修改。
-- 后端编排框架沿用原 RSI-Flow 0.4.14，实现未修改。新增业务节点与适配器位于本项目。
+| 材料 | 位置 |
+|---|---|
+| 调整后的后端 case1.json—case10.json | core-flow/src/main/resources/flow/week4-case/ |
+| 调整后的前端 case1.json—case10.json | 前端仓库 public/cases/ |
+| 实际原前后端运行结果 result1.json—result10.json | case-workbench/results/ |
+| 为什么会这样，逐条说明 | analysis/why1.md—why10.md |
+| 前后程序源码 | case-workbench/solutions/before 与 after |
 
-## 环境与启动
+只收录这十条的公开样例或独立手算反例，历史隐藏测试仅保留通过数量及代码摘要。
 
-需要 JDK 8、Maven 3.8+、Python 3.10+、Git，以及访问 Maven Central 的网络。
-Python 执行器只依赖标准库。公开重放和节点调度无需数据库、Docker 或模型密钥。
+## 构建和启动
+
+需要 JDK 8、Maven 3.8+、Python 3.10+，以及提供项目原有的 SDK Maven 依赖。
 
 ```sh
 git clone https://github.com/156281529-bit/rsi-data-spring-boot.git
 cd rsi-data-spring-boot
-mvn -s maven-settings.xml -DskipTests package
-python start.py
+mvn -s maven-settings.xml -DskipTests install
+python start-cases.py
 ```
 
-start.py 从本项目 target 加载新构建的 JAR，启动 39914 原生服务。
-确认节点装配成功后启动 39915 公开重放执行器，Ctrl+C 可关闭两个进程。
-端口被占用时先关闭上一次启动的本项目进程，启动异常会在终端显示。
-target、运行输出和 Python 缓存均不入库。
+公开 Spring 等依赖从 HTTPS Maven Central 下载。
+原项目依赖 com.horsecoder:auth/common:0.1.15、cc.eamon.open:flow-*:0.4.14 等提供方 SDK。
+这些依赖需要已安装在本机 Maven 仓库或使用提供方授权的 Maven 仓库。
+本仓库不公开上传内部 JAR。未具备原项目 SDK 的机器会在 Maven 依赖解析时报错。
 
-然后按前端仓库 README 启动页面，访问 http://127.0.0.1:3000/context-repair/batch?native=1 。
+默认监听 39915。case 模式入口 Week4CasesStarter 位于原 core-starter 模块，
+加载原 core-web Controller、原 core-flow Service 和新增 FlowCodeCases，避免访问本次案例无关的数据库及服务发现配置。
+原 AppStarter 和完整项目源码保留，环境配置中的凭据改为环境变量占位。
 
-## 调用契约和验收
+## 实际执行契约
 
-- GET http://127.0.0.1:39914/week4/registration 返回 assembled=true 和两个节点注册状态。
-- POST /api/engine/flow 接收 flowId 与 params。流程标识为 @week4.evoagentbench/FAILURE_DIAGNOSIS。
-- WEEK4_DIAGNOSE 读取公开观测并生成诊断，WEEK4_ROUTE 返回 eligible 或 handoff。
-- GET http://127.0.0.1:39915/workflow 返回十题画布，POST /run 验证画布后实际执行公开代码并调用原生节点。
-- 运行回执默认保存在 runner/reproduction-output/latest.json。每题包含独立 invocation、前后程序输出及历史正式判分的哈希绑定。
+POST /api/engine/flow 接收 {"flowId":"@week4.cases/CASE_1","params":{}}，
+原引擎按 case1.json 执行 WEEK4_RUN_CASE_1，调用同输入的原程序与修订程序，校验代码哈希并返回结果。
+其余九条依次为 CASE_2—CASE_10。
+GET /api/cases/1 返回后端 case1.json 完整配置，编号只允许 1—10。
+前端先通过提供的 @horsecoder/flow 加载前端 case JSON，再调用原后端流程入口。
 
-在本项目根目录运行以下命令重放公开程序。
+算法实现由 AI 辅助准备，负责人确认编排结构。每个案例明确记录调整动作、原因及限制。
+案例 1、2 包含固定判题精确比较下的精度差异，不能将其全部描述为违反题面容差。
+框架实现未修改，因此不额外申报 rsi-flow 框架改动仓库。
 
-```sh
-python runner/replay.py --output runner/reproduction-output/public.json
-python runner/new-four/audit.py
-python runner/new-four/replay.py
-```
+## 启动兼容与验收
 
-原十题示范批正式修复 8/10，道数口径与历史冻结批相同。
-四道新增修复均有实际新跑 Qwen3.5-Plus 最终错解、修订代码、同一 Linux 测试集的正式回执。
-累计十四道还包含此前两道历史中间错解修复，完整材料通过上方成果仓库核对。
-本项目公开重放重新执行公开输入，隐藏组判分读取保存的历史正式回执。
-重新取得隐藏组 Linux 判分需要原冻结数据及判题镜像，见成果仓库的复现说明。
+旧版引擎的资源扫描不兼容 Spring Boot 嵌套 JAR。start-cases.py 将本次构建 JAR 解包到忽略目录 .runtime，再启动原 core-starter 的 Week4CasesStarter。原 Controller、Service、FlowCode 和引擎均来自本项目，直接 java -jar 会出现流程未找到。
 
-## 来源与设计
+2026 年 11 月 28 日，原多模块 Maven install 和原前端生产构建均通过。页面实际点击“运行全部 10 条”显示 10/10，前端 @horsecoder/flow 与原后端原生流程均已执行。十份 result 文件来自本轮后端真实返回。使用了已获提供的本机 SDK 依赖缓存，未验证完全空白 SDK 环境的 Maven 构建。
 
-原框架源码 https://github.com/ymxiong/rsi-flow ，提交 93cc223de5bc8f0510801796a46a8ae391725be9。
-vendor/maven 收录原工程运行所需且未发布到 Maven Central 的依赖，文件摘要见 vendor/manifest.json。
-其余依赖从 HTTPS Maven Central 解析。本项目没有改动框架实现。
-本次新增 NativeFlowController 适配器，保留请求和响应契约，并在 finally 中释放引擎。
-历史实验使用上游后端 Controller/Service，当前独立启动适配器用于解除完整平台的鉴权与数据库构建依赖。
-
-后端 SDD 的节点职责、入出参名称、类型与流程 JSON 一致性作为参考。
-当前验证为本地原生引擎注册与调度，未调用远程低代码平台 API 同步流程 JSON。
-
+case1.json—case10.json 含完整案例定义。flow-case1.json—flow-case10.json 是原引擎要求 flow- 前缀的可加载流程文件，必须一起保留。当前流程在本地引擎注册运行，尚未同步远程低代码平台 JSON。

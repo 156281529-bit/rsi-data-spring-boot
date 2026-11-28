@@ -1,0 +1,39 @@
+{
+  "limitation": "",
+  "before": "1",
+  "expected": "0",
+  "formal_history": {
+    "before_passed": 1,
+    "before_reached": 2,
+    "after_passed": 2,
+    "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组",
+    "after_total": 2
+  },
+  "why": "只对正的 V−P 排序会忽略无法兑现的 M−1 个最大容量箱子及其买入成本。",
+  "task_id": "arc186_c",
+  "mode": "live_rsi_flow",
+  "input": "1\n2 2\n3 1\n9 8\n",
+  "trace": [
+    {
+      "output": "1",
+      "stage": "run_before"
+    },
+    {
+      "stage": "explain_adjustment",
+      "adjustment": "降序扫描容量分界，堆维护前部最小购置成本，后部累加正收益。"
+    },
+    {
+      "output": "0",
+      "stage": "run_after"
+    },
+    {
+      "stage": "verify_expected",
+      "passed": true
+    }
+  ],
+  "invocation": "b5f13f2f-af57-4362-ab6c-12e298c741ef",
+  "case_id": 5,
+  "adjustment": "降序扫描容量分界，堆维护前部最小购置成本，后部累加正收益。",
+  "after": "0",
+  "passed": true
+}

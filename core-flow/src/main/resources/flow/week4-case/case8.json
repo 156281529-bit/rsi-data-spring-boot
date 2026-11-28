@@ -1,0 +1,79 @@
+{
+  "id": "@week4.cases/CASE_8",
+  "name": "CASE_8",
+  "type": "flow",
+  "title": "案例 8 · arc188_d",
+  "params": [],
+  "results": [
+    {
+      "name": "result",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "RUN",
+      "type": "event",
+      "reference": "WEEK4_RUN_CASE_8",
+      "params": [],
+      "results": [
+        {
+          "name": "result",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "RUN"
+    },
+    {
+      "source": "RUN",
+      "target": "end"
+    }
+  ],
+  "case_definition": {
+    "case_id": 8,
+    "task_id": "arc188_d",
+    "title": "案例 8 · arc188_d",
+    "input": "15\n5 16 1 12 30 20 4 13 9 8 24 21 26 28 17\n-1 -1 6 -1 -1 -1 -1 -1 -1 -1 -1 29 -1 -1 -1",
+    "expected": "758094847",
+    "previous_output": "231709392",
+    "adjustment": "把固定边收缩成单色或混色路径，拒绝单色闭环，计算合法成环的排列数。",
+    "why": "基线仅禁止数值相邻的配对，没有检查一圈中间项大小关系是否矛盾。",
+    "limitation": "",
+    "input_source": "原题公开样例或独立手算反例",
+    "human_role": "负责人确认固定判题→公开观测→匹配经验→修订一次→复核的结构；算法候选由 AI 辅助准备。",
+    "formal_history": {
+      "before_passed": 1,
+      "before_reached": 2,
+      "after_passed": 42,
+      "after_total": 42,
+      "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组"
+    },
+    "schema": "ten-case-backend-v1",
+    "programs": {
+      "before": "solutions/before/arc188_d.py",
+      "after": "solutions/after/arc188_d.py"
+    },
+    "sha256": {
+      "before": "4b14a56b176ee8243daf5a9599e686fcd19a4ba83df6dda0d499c461e83d77fc",
+      "after": "99d279f3fa9b76b6b80a68f6106b1d1ccf63a85b9f16484d2688dda7293b5b19"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 6
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "@week4.cases/CASE_9",
+  "name": "CASE_9",
+  "type": "flow",
+  "title": "案例 9 · 3638",
+  "params": [],
+  "results": [
+    {
+      "name": "result",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "RUN",
+      "type": "event",
+      "reference": "WEEK4_RUN_CASE_9",
+      "params": [],
+      "results": [
+        {
+          "name": "result",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "RUN"
+    },
+    {
+      "source": "RUN",
+      "target": "end"
+    }
+  ],
+  "case_definition": {
+    "case_id": 9,
+    "task_id": "3638",
+    "title": "案例 9 · 3638",
+    "input": "\"abbccc\"",
+    "expected": "1",
+    "previous_output": "2",
+    "adjustment": "按相邻字母的最终频次取零或目标频次，动态规划考虑一次改字抵消删除与插入。",
+    "why": "旧程序限制了可转移的字母，并错误累计跨字符收益。abbccc 可将 a 改成 b，一步得到 bbbccc。",
+    "limitation": "",
+    "input_source": "原题公开样例或独立手算反例",
+    "human_role": "负责人确认固定判题→公开观测→匹配经验→修订一次→复核的结构；算法候选由 AI 辅助准备。",
+    "formal_history": {
+      "before_passed": 5,
+      "before_reached": 6,
+      "after_passed": 43,
+      "after_total": 43,
+      "source": "历史 Linux 固定判题回执，当前公开重放不重判隐藏组"
+    },
+    "schema": "ten-case-backend-v1",
+    "programs": {
+      "before": "solutions/before/3638.py",
+      "after": "solutions/after/3638.py"
+    },
+    "sha256": {
+      "before": "38be6defd2e2458a6788c1efdd2fe4f3b13e87fdc61d56d4fec46835994af977",
+      "after": "b1b51b1c026e6199063623bef556a8fdc1d41637e1a347ad4806aa63059b39c2"
+    },
+    "method": "makeStringGood",
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 6
+    }
+  }
+}
