@@ -19,9 +19,9 @@ public class AppTestStarter {
 
     private static final Logger logger = LoggerFactory.getLogger(AppTestStarter.class);
 
-    private static final int DB_PORT = 49910;
+    private static final int DB_PORT = 40845;
 
-    private static final String DB_SCHEMA = "flowTesting-coredev-db";
+    private static final String DB_SCHEMA = "dataTesting-coredev-db";
 
     private static final String JDBC_CONNECTION = "jdbc:mysql://dev.database.horsecoder.com:" + DB_PORT + "/" + DB_SCHEMA + "?useUnicode=true&characterEncoding=utf-8&serverTimezone=GMT";
 

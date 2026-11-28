@@ -2,11 +2,9 @@
 import argparse
 import hashlib
 import json
-import os
 import subprocess
 import sys
 from pathlib import Path
-from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent
 CALL = """
@@ -25,7 +23,6 @@ def run(number):
     assert case["steps"] == ["run_before", "explain_adjustment", "run_after", "verify_expected"]
     outputs = {}
     trace = []
-    native = None
     for step in case["steps"]:
         if step in ("run_before", "run_after"):
             side = step.removeprefix("run_")
@@ -39,30 +36,19 @@ def run(number):
             outputs[side] = result.stdout.strip()
             trace.append({"stage": step, "output": outputs[side]})
         elif step == "explain_adjustment":
-            trace.append({"stage": step, "adjustment": case["adjustment"], "native": native})
+            trace.append({"stage": step, "adjustment": case["adjustment"]})
         else:
             trace.append({"stage": step, "passed": outputs["after"] == case["expected"]})
     passed = outputs["after"] == case["expected"]
     return dict(case_id=number, task_id=case["task_id"], input=case["input"], expected=case["expected"],
                 before=outputs["before"], after=outputs["after"], passed=passed,
                 why=case["why"], adjustment=case["adjustment"], limitation=case["limitation"],
-                mode="live_rsi_flow" if native else "human_reviewed_public_replay",
+                mode="human_reviewed_public_replay",
                 trace=trace, formal_history=case["formal_history"])
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--case", type=int)
-    parser.add_argument("--save-all", action="store_true")
+    parser.add_argument("--case", type=int, required=True)
     args = parser.parse_args()
-    if args.save_all:
-        folder = ROOT / "results"
-        folder.mkdir(exist_ok=True)
-        for n in range(1, 11):
-            result = run(n)
-            assert result["passed"], result["task_id"]
-            (folder / f"result{n}.json").write_text(
-                json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
-        print("Ten public cases passed; result1.json through result10.json saved.")
-    else:
-        print(json.dumps(run(args.case), ensure_ascii=True))
+    print(json.dumps(run(args.case), ensure_ascii=True))

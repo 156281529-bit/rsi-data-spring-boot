@@ -15,7 +15,7 @@
     <artifactId>core</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
-    <name>flowTesting-core</name>
+    <name>dataTesting-core</name>
     <description>服务：core</description>
 
     <modules>

@@ -11,6 +11,7 @@
   },
   "why": "缺失子序列的计数忽略相邻目标字符是否相同，两个覆盖条件被混为一类。",
   "task_id": "arc186_e",
+  "backend_node": "FLOW_CODE_RUN",
   "mode": "live_rsi_flow",
   "input": "400 3 9\n1 8 6",
   "trace": [
@@ -31,7 +32,7 @@
       "passed": true
     }
   ],
-  "invocation": "6dcc845b-6755-4720-ac47-33d8b6fd8774",
+  "invocation": "325f628d-cdf8-4dfe-9a7f-74bec5202fc4",
   "case_id": 7,
   "adjustment": "按第一次遇见目标字符切段，对相邻字符相等和不同分别建立转移。",
   "after": "417833302",

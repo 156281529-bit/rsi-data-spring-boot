@@ -1,6 +1,6 @@
 spring:
   application:
-    name: flowTesting-core
+    name: dataTesting-core
   profiles:
     active: prod
   main:

@@ -23,8 +23,8 @@ public class SwaggerConfig {
 
     private ApiInfo apiInfo() {
         return new ApiInfoBuilder()
-                .title("flowTesting-core")
-                .description("flowTesting-core api document<br/> 服务：core")
+                .title("dataTesting-core")
+                .description("dataTesting-core api document<br/> 服务：core")
                 .contact(new Contact("eamon", "https://eamon.cc", "eamon@eamon.cc"))
                 .termsOfServiceUrl("https://eamon.cc")
                 .version("1.0.0")

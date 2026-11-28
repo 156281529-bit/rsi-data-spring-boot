@@ -11,6 +11,7 @@
   },
   "why": "旧程序限制了可转移的字母，并错误累计跨字符收益。abbccc 可将 a 改成 b，一步得到 bbbccc。",
   "task_id": "3638",
+  "backend_node": "FLOW_CODE_RUN",
   "mode": "live_rsi_flow",
   "input": "\"abbccc\"",
   "trace": [
@@ -31,7 +32,7 @@
       "passed": true
     }
   ],
-  "invocation": "18f54e80-a5f6-4333-b7ae-897e98030085",
+  "invocation": "8cdb44d1-a03f-451b-b91d-0e27ad24588f",
   "case_id": 9,
   "adjustment": "按相邻字母的最终频次取零或目标频次，动态规划考虑一次改字抵消删除与插入。",
   "after": "1",

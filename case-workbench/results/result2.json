@@ -11,6 +11,7 @@
   },
   "why": "原候选用浮点二分反复计算路径收益，大图的历史运行还出现过超时。",
   "task_id": "abc324_f",
+  "backend_node": "FLOW_CODE_RUN",
   "mode": "live_rsi_flow",
   "input": "2 1\n1 2 8 3\n",
   "trace": [
@@ -31,7 +32,7 @@
       "passed": true
     }
   ],
-  "invocation": "2cdf4b4f-7123-48fb-b66b-8af14da9642e",
+  "invocation": "d8fb6e3b-86a7-4e88-a020-0fda1581c6c3",
   "case_id": 2,
   "adjustment": "将每轮 DAG 最长路比较写成整数差 Bq−Cp，用获胜路径的实际分数更新比率。",
   "after": "2.6666666666666667",

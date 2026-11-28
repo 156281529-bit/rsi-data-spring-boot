@@ -12,7 +12,7 @@ RUN mvn clean package
 RUN mv core-starter/target/core-starter-1.0.0-executable.jar /usr/local/core-1.0.0.jar \
    && rm -rf /usr/local/build
 #运行容器后执行的第一条命令
-ENTRYPOINT ["java","-jar","-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=39912","/usr/local/core-1.0.0.jar","--spring.profiles.active=remote"]
+ENTRYPOINT ["java","-jar","-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=30847","/usr/local/core-1.0.0.jar","--spring.profiles.active=remote"]
 #暴露端口
-EXPOSE 39910
-EXPOSE 39912
+EXPOSE 30845
+EXPOSE 30847

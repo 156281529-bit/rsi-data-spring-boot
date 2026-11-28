@@ -16,7 +16,7 @@ import org.springframework.web.bind.annotation.ResponseBody;
  * Email: eamon@horsecoder.com
  */
 @FeignClient(
-    value = "flowTesting-core",
+    value = "dataTesting-core",
     path = "/facade/engine/flow"
 )
 public interface FlowEngineFacade {

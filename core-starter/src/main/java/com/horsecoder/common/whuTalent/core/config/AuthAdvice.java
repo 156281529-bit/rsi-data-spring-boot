@@ -2,6 +2,7 @@ package com.horsecoder.common.whuTalent.core.config;
 
 import com.horsecoder.auth.aop.deserializer.model.Body;
 import org.aspectj.lang.annotation.Aspect;
+import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Component;
 
 import javax.servlet.http.HttpServletRequest;
@@ -14,6 +15,7 @@ import javax.servlet.http.HttpServletResponse;
  */
 @Aspect
 @Component
+@Profile("!cases")
 public class AuthAdvice extends com.horsecoder.auth.advice.AuthAdvice {
 
     @Override

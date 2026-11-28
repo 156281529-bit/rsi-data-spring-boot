@@ -1,5 +1,5 @@
 server:
-  port: 39910
+  port: 30845
 
 spring:
   cache:
@@ -13,14 +13,14 @@ spring:
         max-wait: 1000ms
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://129.211.218.146:3306/test?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=Asia/Shanghai
-    username: root
-    password: ${PASSWORD:}
+    url: ${RSI_DATASOURCE_URL}
+    username: ${RSI_DATASOURCE_USERNAME}
+    password: ${RSI_DATASOURCE_PASSWORD}
     druid:
       driver-class-name: ${spring.datasource.driver-class-name}
-      url: ${spring.datasource.url}
-      username: ${spring.datasource.username}
-      password: ${spring.datasource.password}
+      url: ${RSI_DATASOURCE_URL}
+      username: ${RSI_DATASOURCE_USERNAME}
+      password: ${RSI_DATASOURCE_PASSWORD}
       initial-size: 2
       max-active: 10
       min-idle: 2
@@ -39,7 +39,7 @@ spring:
 eureka:
   client:
     service-url:
-      defaultZone: http://dev.center.horsecoder.com:11096/eureka
+      defaultZone: ${RSI_DISCOVERY_URL}
     fetch-registry: true
     registry-fetch-interval-seconds: 8
     enabled: false

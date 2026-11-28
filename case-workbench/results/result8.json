@@ -11,6 +11,7 @@
   },
   "why": "基线仅禁止数值相邻的配对，没有检查一圈中间项大小关系是否矛盾。",
   "task_id": "arc188_d",
+  "backend_node": "FLOW_CODE_RUN",
   "mode": "live_rsi_flow",
   "input": "15\n5 16 1 12 30 20 4 13 9 8 24 21 26 28 17\n-1 -1 6 -1 -1 -1 -1 -1 -1 -1 -1 29 -1 -1 -1",
   "trace": [
@@ -31,7 +32,7 @@
       "passed": true
     }
   ],
-  "invocation": "d334af54-eed9-4b52-b476-51cacd086aa4",
+  "invocation": "5450f71f-2e9f-4945-936a-754ddb33738b",
   "case_id": 8,
   "adjustment": "把固定边收缩成单色或混色路径，拒绝单色闭环，计算合法成环的排列数。",
   "after": "758094847",

@@ -1,4 +1,4 @@
-"""Start the provided backend's case-enabled core-starter artifact."""
+"""Start the course project's original AppStarter with the local cases profile."""
 import os
 import subprocess
 import sys
@@ -27,8 +27,9 @@ with zipfile.ZipFile(jar) as archive:
 classpath = str(runtime / "classes") + os.pathsep + str(runtime / "lib/*")
 try:
     subprocess.run(["java", "-Dfile.encoding=UTF-8", "-cp", classpath,
-        "com.horsecoder.common.whuTalent.core.Week4CasesStarter",
+        "com.horsecoder.common.whuTalent.core.AppStarter",
         "--spring.profiles.active=cases", "--spring.cloud.bootstrap.enabled=false",
-        "--server.address=127.0.0.1", "--server.port=39915"], cwd=root, env=environment, check=True)
+        "--server.address=127.0.0.1", "--server.port=" + os.environ.get("CASE_BACKEND_PORT", "39915")],
+        cwd=root, env=environment, check=True)
 except KeyboardInterrupt:
     pass

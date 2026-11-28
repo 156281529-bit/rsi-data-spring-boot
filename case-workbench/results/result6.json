@@ -11,6 +11,7 @@
   },
   "why": "基线在最后一位把部分多余待填子树也计为可结束，三项序列即可复现。",
   "task_id": "arc186_d",
+  "backend_node": "FLOW_CODE_RUN",
   "mode": "live_rsi_flow",
   "input": "3\n2 1 2\n",
   "trace": [
@@ -31,7 +32,7 @@
       "passed": true
     }
   ],
-  "invocation": "c4a4b0df-12ea-4d67-b20f-66df75be479d",
+  "invocation": "7d88fa9f-fa31-4b43-8b6a-f9deb8ea0cf2",
   "case_id": 6,
   "adjustment": "保留既有组合计数，只在最后尚余一个槽位时允许放入叶子。",
   "after": "2",

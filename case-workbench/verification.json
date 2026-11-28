@@ -1,0 +1,333 @@
+{
+  "frontend": "ymxiong/rsi-data-platform in Edge /cases → Next.js and @horsecoder/flow",
+  "backend": "ymxiong/rsi-data-spring-boot AppStarter → FlowEngineController → FLOW_CODE_RUN",
+  "rounds": [
+    {
+      "round": 1,
+      "started": "2026-11-28T11:44:34.258Z",
+      "completed": "2026-11-28T11:44:43.183Z",
+      "browserStatus": "本轮已通过 10/10 条",
+      "results": [
+        {
+          "case_id": 1,
+          "task_id": "abc319_c",
+          "passed": true,
+          "invocation": "96a2bcae-053c-4a6a-bc54-f504478e20c0",
+          "before": "0.6666666666666666",
+          "expected": "0.666666666666666666666666666667",
+          "after": "0.666666666666666666666666666667",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 2,
+          "task_id": "abc324_f",
+          "passed": true,
+          "invocation": "d8fb6e3b-86a7-4e88-a020-0fda1581c6c3",
+          "before": "2.6666666666666670",
+          "expected": "2.6666666666666667",
+          "after": "2.6666666666666667",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 3,
+          "task_id": "arc184_c",
+          "passed": true,
+          "invocation": "0117a305-f50e-4692-abd4-9d2677cbe3ef",
+          "before": "5",
+          "expected": "4",
+          "after": "4",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 4,
+          "task_id": "abc376_g",
+          "passed": true,
+          "invocation": "9d74d340-9b86-44c5-ac50-6b1dab712c03",
+          "before": "83187032",
+          "expected": "582309208",
+          "after": "582309208",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 5,
+          "task_id": "arc186_c",
+          "passed": true,
+          "invocation": "9aa225a8-10b6-4b0c-a2f9-200b477019d2",
+          "before": "1",
+          "expected": "0",
+          "after": "0",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 6,
+          "task_id": "arc186_d",
+          "passed": true,
+          "invocation": "7d88fa9f-fa31-4b43-8b6a-f9deb8ea0cf2",
+          "before": "3",
+          "expected": "2",
+          "after": "2",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 7,
+          "task_id": "arc186_e",
+          "passed": true,
+          "invocation": "325f628d-cdf8-4dfe-9a7f-74bec5202fc4",
+          "before": "912271155",
+          "expected": "417833302",
+          "after": "417833302",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 8,
+          "task_id": "arc188_d",
+          "passed": true,
+          "invocation": "5450f71f-2e9f-4945-936a-754ddb33738b",
+          "before": "231709392",
+          "expected": "758094847",
+          "after": "758094847",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 9,
+          "task_id": "3638",
+          "passed": true,
+          "invocation": "8cdb44d1-a03f-451b-b91d-0e27ad24588f",
+          "before": "2",
+          "expected": "1",
+          "after": "1",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 10,
+          "task_id": "arc195_d",
+          "passed": true,
+          "invocation": "08804480-8872-4909-bc57-5d6b566cb1a8",
+          "before": "2",
+          "expected": "3",
+          "after": "3",
+          "mode": "live_rsi_flow"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "started": "2026-11-28T11:44:43.901Z",
+      "completed": "2026-11-28T11:44:52.601Z",
+      "browserStatus": "本轮已通过 10/10 条",
+      "results": [
+        {
+          "case_id": 1,
+          "task_id": "abc319_c",
+          "passed": true,
+          "invocation": "00e47c48-d6db-464b-a7ac-fc2ab7a77d72",
+          "before": "0.6666666666666666",
+          "expected": "0.666666666666666666666666666667",
+          "after": "0.666666666666666666666666666667",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 2,
+          "task_id": "abc324_f",
+          "passed": true,
+          "invocation": "845222d0-5896-4fe9-be00-5b3c7f9e6c92",
+          "before": "2.6666666666666670",
+          "expected": "2.6666666666666667",
+          "after": "2.6666666666666667",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 3,
+          "task_id": "arc184_c",
+          "passed": true,
+          "invocation": "37cd481f-c956-466a-88e1-111351552181",
+          "before": "5",
+          "expected": "4",
+          "after": "4",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 4,
+          "task_id": "abc376_g",
+          "passed": true,
+          "invocation": "4795c862-9d5f-4f50-a5b1-86a12a5af357",
+          "before": "83187032",
+          "expected": "582309208",
+          "after": "582309208",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 5,
+          "task_id": "arc186_c",
+          "passed": true,
+          "invocation": "6eb90550-7a2e-4d21-9725-d153886d6927",
+          "before": "1",
+          "expected": "0",
+          "after": "0",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 6,
+          "task_id": "arc186_d",
+          "passed": true,
+          "invocation": "9348e265-9575-4498-b085-0850aabba3f7",
+          "before": "3",
+          "expected": "2",
+          "after": "2",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 7,
+          "task_id": "arc186_e",
+          "passed": true,
+          "invocation": "4a632110-5914-4524-a384-4d9e27aa2e6a",
+          "before": "912271155",
+          "expected": "417833302",
+          "after": "417833302",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 8,
+          "task_id": "arc188_d",
+          "passed": true,
+          "invocation": "4d658042-29dc-4743-b3d5-698fc9515456",
+          "before": "231709392",
+          "expected": "758094847",
+          "after": "758094847",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 9,
+          "task_id": "3638",
+          "passed": true,
+          "invocation": "12030089-770a-43ea-96c1-13a4476dc976",
+          "before": "2",
+          "expected": "1",
+          "after": "1",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 10,
+          "task_id": "arc195_d",
+          "passed": true,
+          "invocation": "7e450223-237a-4b6a-a905-5054784461e1",
+          "before": "2",
+          "expected": "3",
+          "after": "3",
+          "mode": "live_rsi_flow"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "started": "2026-11-28T11:44:53.395Z",
+      "completed": "2026-11-28T11:45:02.222Z",
+      "browserStatus": "本轮已通过 10/10 条",
+      "results": [
+        {
+          "case_id": 1,
+          "task_id": "abc319_c",
+          "passed": true,
+          "invocation": "4f40aaf2-bf34-46f1-b362-ab08f2e685e4",
+          "before": "0.6666666666666666",
+          "expected": "0.666666666666666666666666666667",
+          "after": "0.666666666666666666666666666667",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 2,
+          "task_id": "abc324_f",
+          "passed": true,
+          "invocation": "1b53c516-fb19-4bab-a85b-52246aef7aee",
+          "before": "2.6666666666666670",
+          "expected": "2.6666666666666667",
+          "after": "2.6666666666666667",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 3,
+          "task_id": "arc184_c",
+          "passed": true,
+          "invocation": "dd9ef290-a68e-414c-9be2-1e52eadf5cff",
+          "before": "5",
+          "expected": "4",
+          "after": "4",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 4,
+          "task_id": "abc376_g",
+          "passed": true,
+          "invocation": "80d63005-232b-41ac-993c-7940b28aab90",
+          "before": "83187032",
+          "expected": "582309208",
+          "after": "582309208",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 5,
+          "task_id": "arc186_c",
+          "passed": true,
+          "invocation": "69a97f96-2a19-4639-ab1e-4abd0ba0e2fe",
+          "before": "1",
+          "expected": "0",
+          "after": "0",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 6,
+          "task_id": "arc186_d",
+          "passed": true,
+          "invocation": "0e9901a2-c73a-41d7-b923-295abe36df5c",
+          "before": "3",
+          "expected": "2",
+          "after": "2",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 7,
+          "task_id": "arc186_e",
+          "passed": true,
+          "invocation": "7be99e38-40e2-4b10-b2f5-ab0db36a3d77",
+          "before": "912271155",
+          "expected": "417833302",
+          "after": "417833302",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 8,
+          "task_id": "arc188_d",
+          "passed": true,
+          "invocation": "60fafa31-5f67-44a5-b60c-baa03653fb48",
+          "before": "231709392",
+          "expected": "758094847",
+          "after": "758094847",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 9,
+          "task_id": "3638",
+          "passed": true,
+          "invocation": "2a285111-057f-44d4-a330-53fc9fb27ad7",
+          "before": "2",
+          "expected": "1",
+          "after": "1",
+          "mode": "live_rsi_flow"
+        },
+        {
+          "case_id": 10,
+          "task_id": "arc195_d",
+          "passed": true,
+          "invocation": "4b462f5a-e2b2-4105-9484-5a6cc46de887",
+          "before": "2",
+          "expected": "3",
+          "after": "3",
+          "mode": "live_rsi_flow"
+        }
+      ]
+    }
+  ],
+  "frontend_upstream": "19320a16b6527c21dea0d7cd23bfcad75c955205",
+  "backend_upstream": "58051d9b7e679e9730e0a431fc5229cc01f972dd",
+  "frontend_build": "npm ci && npm run build"
+}

@@ -26,7 +26,6 @@
                 <artifactId>spring-boot-maven-plugin</artifactId>
                 <configuration>
                     <classifier>executable</classifier>
-                    <mainClass>com.horsecoder.common.whuTalent.core.Week4CasesStarter</mainClass>
                 </configuration>
             </plugin>
             <plugin>

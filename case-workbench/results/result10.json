@@ -11,6 +11,7 @@
   },
   "why": "旧程序只统计某值出现的段数就扣减成本，忽略了移动距离。1 2 1 至少需要三步。",
   "task_id": "arc195_d",
+  "backend_node": "FLOW_CODE_RUN",
   "mode": "live_rsi_flow",
   "input": "1\n3\n1 2 1\n",
   "trace": [
@@ -31,7 +32,7 @@
       "passed": true
     }
   ],
-  "invocation": "147ff518-bd70-4155-964e-6b48425da74d",
+  "invocation": "08804480-8872-4909-bc57-5d6b566cb1a8",
   "case_id": 10,
   "adjustment": "以未交换或交换末尾相邻元素为状态，计算交换次数与最终连续段数。",
   "after": "3",

@@ -11,4 +11,4 @@ ADD core-starter/target/core-starter-1.0.0-executable.jar /usr/local/core-1.0.0.
 # 运行容器后执行的第一条命令
 ENTRYPOINT ["java","-jar","/usr/local/core-1.0.0.jar","--spring.profiles.active=test"]
 #暴露端口
-EXPOSE 39910
+EXPOSE 30845

@@ -9,20 +9,13 @@ import org.springframework.cache.annotation.EnableCaching;
 import org.springframework.cloud.client.discovery.EnableDiscoveryClient;
 import org.springframework.cloud.openfeign.EnableFeignClients;
 import org.springframework.context.annotation.ComponentScan;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.Profile;
 import org.springframework.transaction.annotation.EnableTransactionManagement;
 import springfox.documentation.swagger2.annotations.EnableSwagger2;
 
 @SpringBootApplication
-@EnableFeignClients(basePackages = {
-})
-@EnableDiscoveryClient
-@EnableCaching
 @ServletComponentScan("com.horsecoder.common.whuTalent.core")
-@EnableTransactionManagement
-@MapperScan(value = {
-        "com.horsecoder.common.whuTalent.core.datainterface"
-})
-@EnableSwagger2
 @ComponentScan(basePackages = {
         "com.horsecoder.common.whuTalent.core",
 })
@@ -36,4 +29,14 @@ public class AppStarter {
         SpringApplication.run(AppStarter.class, args);
     }
 
+    @Configuration
+    @Profile("!cases")
+    @EnableFeignClients
+    @EnableDiscoveryClient
+    @EnableCaching
+    @EnableTransactionManagement
+    @MapperScan("com.horsecoder.common.whuTalent.core.datainterface")
+    @EnableSwagger2
+    static class PlatformInfrastructure {
+    }
 }

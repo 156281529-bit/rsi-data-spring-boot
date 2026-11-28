@@ -11,6 +11,7 @@
   },
   "why": "基线仅按最低置位的位置奇偶判断山折，漏掉同层折痕交替的方向。",
   "task_id": "arc184_c",
+  "backend_node": "FLOW_CODE_RUN",
   "mode": "live_rsi_flow",
   "input": "6\n0 2 3 5 7 8",
   "trace": [
@@ -31,7 +32,7 @@
       "passed": true
     }
   ],
-  "invocation": "37b6efc6-bdcc-4220-a801-877dd8b74d26",
+  "invocation": "0117a305-f50e-4692-abd4-9d2677cbe3ef",
   "case_id": 3,
   "adjustment": "按移位余数 mod 4 确定奇数位置，剩余偶数位置除二递归。",
   "after": "4",

@@ -11,6 +11,7 @@
   },
   "why": "基线在第一个样例把 2/3 输出为二进制浮点的短十进制表示。",
   "task_id": "abc319_c",
+  "backend_node": "FLOW_CODE_RUN",
   "mode": "live_rsi_flow",
   "input": "3 1 9\n2 5 6\n2 7 1\n",
   "trace": [
@@ -31,7 +32,7 @@
       "passed": true
     }
   ],
-  "invocation": "7817365b-9033-451c-af64-ba681e83b79c",
+  "invocation": "96a2bcae-053c-4a6a-bc54-f504478e20c0",
   "case_id": 1,
   "adjustment": "按已揭示格子的集合累加合法顺序，保留整数分子，最后做一次高精度除法。",
   "after": "0.666666666666666666666666666667",

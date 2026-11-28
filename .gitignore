@@ -79,6 +79,4 @@ fabric.properties
 
 application-prod*.yaml
 Dockerfile.prod*
-
-.runtime/
-__pycache__/
+/.runtime/
