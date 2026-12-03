@@ -1,0 +1,19 @@
+{
+  "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_FULL_JUDGE",
+  "name": "WEEK5_FULL_JUDGE",
+  "title": "隔离环境正式判题",
+  "type": "flow",
+  "params": [{ "name": "structure", "type": "String", "notnull": true }],
+  "results": [{ "name": "judgeReceipt", "type": "String", "notnull": true }],
+  "nodes": [{
+    "id": "RUN_OFFICIAL_JUDGE",
+    "type": "event",
+    "reference": "WEEK5_FULL_JUDGE_EVENT",
+    "params": [{ "name": "structure", "type": "String", "notnull": true }],
+    "results": [{ "name": "judgeReceipt", "type": "String", "notnull": true }]
+  }],
+  "routes": [
+    { "source": "start", "target": "RUN_OFFICIAL_JUDGE", "condition": "true" },
+    { "source": "RUN_OFFICIAL_JUDGE", "target": "end", "condition": "true" }
+  ]
+}

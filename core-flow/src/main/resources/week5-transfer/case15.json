@@ -1,0 +1,78 @@
+{
+  "case_definition": {
+    "case_id": 15,
+    "task_id": "abc327_e",
+    "title": "扩展留出案例 15 · abc327_e",
+    "input": "3\n1000 600 1200\n",
+    "expected": "256.735020470879931",
+    "previous_output": "256.73502047088016",
+    "input_source": "历史公开样例",
+    "why": "首个公开样例在精确小数串口径下不同",
+    "adjustment": "归档修订用高精度评估评分",
+    "limitation": "题面容差和固定小数串是不同口径。历史正式判分修订后仍失败。",
+    "formal_history": {
+      "before": {
+        "reward": 0.0,
+        "passed": 0,
+        "total": 1,
+        "results": [
+          -2
+        ],
+        "judge_python": "3.12.16",
+        "judge_platform": "Linux"
+      },
+      "after": {
+        "passed": 8,
+        "total": 9,
+        "results": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -2
+        ],
+        "reward": 0.0,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "id": "abc327_e",
+        "after_sha256": "1c3bdf01347d45dd8e9f857da9184aaa8fe4e175b12f9574691971f3c5caf0c5",
+        "dataset_sha256": "7d5d1fc079ae6f5d7edba68912a200b781b4d30e7ac636817b70204726806f1f",
+        "groups_available": 15,
+        "error_code": -2
+      }
+    },
+    "programs": {
+      "before": "solutions/before/abc327_e.py",
+      "after": "solutions/after/abc327_e.py"
+    },
+    "sha256": {
+      "before": "fcae4dfee6bb496a15f22d1043f2f3d9fca8714a0370fd0c12558af04142759c",
+      "after": "1c3bdf01347d45dd8e9f857da9184aaa8fe4e175b12f9574691971f3c5caf0c5"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 8
+    },
+    "transfer_profile": {
+      "constraintTags": [
+        "numeric-output",
+        "bounded-search"
+      ],
+      "failureTags": [
+        "numeric-precision"
+      ],
+      "constraintSummary": "选择保持原顺序的表现评分并计算最高衰减评分"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "case_definition": {
+    "case_id": 19,
+    "task_id": "abc390_f",
+    "title": "扩展留出案例 19 · abc390_f",
+    "input": "10\n5 1 10 9 2 5 6 9 1 6",
+    "expected": "129",
+    "previous_output": "117",
+    "input_source": "历史官方公开样例",
+    "why": "基线对相邻值同时出现在区间内的次数使用了不正确的区间边界。",
+    "adjustment": "归档终稿改用容斥，按位置列表计算两个相邻值同时出现的区间数。",
+    "limitation": "修订前程序来自实际工具写入。历史正式评测针对修订终稿。",
+    "formal_history": {
+      "after": {
+        "reward": 1.0,
+        "passed": 43,
+        "total": 43
+      }
+    },
+    "provenance": {
+      "event": "51091587",
+      "session_sha256": "7004dd6b3ae2e0efd0e03a4dd7c27b41548ae5d670465bf7fc6284c585041b9e",
+      "dataset_sha256": "a837f17ce285d674ea2dbc3743aee6abcc80e8e4762dabed0304b564d363fa75"
+    },
+    "programs": {
+      "before": "solutions/before/abc390_f.py",
+      "after": "solutions/after/abc390_f.py"
+    },
+    "sha256": {
+      "before": "31fabc1ea47295576582306cfb4518721234d28ecb8485b48d99d164ea0aa8bd",
+      "after": "ade0ba9559e8998e8ddf49f1fb60da9f098a7e66de0fde07dbc7e5865fb215a3"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 8
+    },
+    "transfer_profile": {
+      "constraintTags": [
+        "sequential-state",
+        "global-pairing"
+      ],
+      "failureTags": [
+        "local-check-insufficient"
+      ],
+      "constraintSummary": "对所有连续区间统计值域连续成分的总数"
+    }
+  }
+}

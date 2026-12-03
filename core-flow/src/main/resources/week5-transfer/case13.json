@@ -1,0 +1,55 @@
+{
+  "case_definition": {
+    "case_id": 13,
+    "task_id": "abc374_d",
+    "title": "留出案例 13 · abc374_d",
+    "input": "3 2 1\n1 3 2 1\n0 2 0 0\n3 0 2 0\n",
+    "expected": "6.44317475868633722080",
+    "previous_output": "6.44317475868633771086",
+    "adjustment": "用子集和末端为状态，按历史判题的扩展精度累加。",
+    "why": "旧程序按双精度输出，固定判题的精确小数串不同。",
+    "limitation": "精确小数串与题面浮点容差是不同口径。",
+    "input_source": "历史公开样例",
+    "formal_history": {
+      "before": {
+        "passed": 0,
+        "total": 1,
+        "reward": 0.0
+      },
+      "after": {
+        "passed": 44,
+        "total": 44,
+        "reward": 1.0
+      }
+    },
+    "programs": {
+      "before": "solutions/before/abc374_d.py",
+      "after": "solutions/after/abc374_d.py"
+    },
+    "sha256": {
+      "before": "c4d8fae816d1748ea9894f78b94206f652ea45c3e8a2185b5e74da4864eda119",
+      "after": "d411c5fca07f6a10656d1168a8057e22fa0f5a765c304bf1647a8fb7fce5707d"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 8
+    },
+    "transfer_profile": {
+      "constraintTags": [
+        "numeric-output",
+        "bounded-search"
+      ],
+      "failureTags": [
+        "numeric-precision"
+      ],
+      "constraintSummary": "每段可以双向绘制，移动和绘制速度不同，输出最短时间"
+    }
+  }
+}

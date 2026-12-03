@@ -1,5 +1,6 @@
 """Start the course project's original AppStarter with the local cases profile."""
 import os
+from hashlib import sha256
 import subprocess
 import sys
 import zipfile
@@ -10,7 +11,7 @@ jar = root / "core-starter/target/core-starter-1.0.0-executable.jar"
 if not jar.exists():
     raise SystemExit("Build first: mvn -s maven-settings.xml -DskipTests install")
 environment = dict(os.environ, PYTHON_EXECUTABLE=sys.executable)
-runtime = root / ".runtime/cases-flow-0.4.15"
+runtime = root / ".runtime" / ("cases-" + sha256(jar.read_bytes()).hexdigest()[:16])
 runtime.mkdir(parents=True, exist_ok=True)
 with zipfile.ZipFile(jar) as archive:
     for entry in archive.infolist():

@@ -1,0 +1,66 @@
+{
+  "case_definition": {
+    "case_id": 12,
+    "task_id": "abc335_c",
+    "title": "留出案例 12 · abc335_c",
+    "input": "3 2\n1 U\n2 3\n",
+    "expected": "2 0",
+    "previous_output": "3 0",
+    "adjustment": "记录头部经过的点并按查询节号回溯。",
+    "why": "移动后未更新尾部节段所对应的位置。",
+    "limitation": "固定已有反例。",
+    "input_source": "历史独立反例",
+    "formal_history": {
+      "before": {
+        "passed": 0,
+        "total": 1,
+        "reward": 0.0
+      },
+      "after": {
+        "passed": 13,
+        "total": 13,
+        "reward": 1.0
+      }
+    },
+    "programs": {
+      "before": "solutions/before/abc335_c.py",
+      "after": "solutions/after/abc335_c.py"
+    },
+    "sha256": {
+      "before": "9a5fb09b3a250982840d61c1bd86a8de0beeb3d4d413222c00498842ed54dab4",
+      "after": "de48fdcced0b07f6eb29fdf190596e5c785ee85b5ab50cf5c895b928af970634"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 8
+    },
+    "transfer_profile": {
+      "constraintTags": [
+        "sequential-state",
+        "string-queries"
+      ],
+      "failureTags": [
+        "stale-state",
+        "transition-boundary"
+      ],
+      "constraintSummary": "蛇头按操作移动，查询返回当前第 k 节的位置"
+    },
+    "regression": {
+      "input": "3 3\n2 3\n1 U\n2 1\n",
+      "expected": "3 0\n1 1",
+      "source": "独立手算，初始尾部与移动后头部查询"
+    },
+    "acceptance": {
+      "input": "3 5\n1 U\n1 R\n2 3\n2 2\n2 1\n",
+      "expected": "1 0\n1 1\n2 1",
+      "source": "手算，两次移动后分别查询三节"
+    }
+  }
+}

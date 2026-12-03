@@ -1,0 +1,36 @@
+{
+  "case_definition": {
+    "case_id": 20,
+    "task_id": "3762",
+    "title": "maximize-the-minimum-game-score",
+    "input": "[2, 4]\n3",
+    "expected": "4",
+    "statement": "You are given an array points of size n and an integer m. There is another array gameScore of size n, where gameScore[i] represents the score achieved at the i^th game. Initially, gameScore[i] == 0 for all i.\nYou start at index -1, which is outside the array (before the first position at index 0). You can make at most m moves. In each move, you can either:\n\nIncrease the index by 1 and add points[i] to gameScore[i].\nDecrease the index by 1 and add points[i] to gameScore[i].\n\nNote that the index must always remain within the bounds of the array after the first move.\nReturn the maximum possible minimum value in gameScore after at most m moves.\n \nExample 1:\n\nInput: points = [2,4], m = 3\nOutput: 4\nExplanation:\nInitially, index i = -1 and gameScore = [0, 0].\n\n\n\nMove\nIndex\ngameScore\n\n\n\n\nIncrease i\n0\n[2, 0]\n\n\nIncrease i\n1\n[2, 4]\n\n\nDecrease i\n0\n[4, 4]\n\n\n\nThe minimum value in gameScore is 4, and this is the maximum possible minimum among all configurations. Hence, 4 is the output.\n\nExample 2:\n\nInput: points = [1,2,3], m = 5\nOutput: 2\nExplanation:\nInitially, index i = -1 and gameScore = [0, 0, 0].\n\n\n\nMove\nIndex\ngameScore\n\n\n\n\nIncrease i\n0\n[1, 0, 0]\n\n\nIncrease i\n1\n[1, 2, 0]\n\n\nDecrease i\n0\n[2, 2, 0]\n\n\nIncrease i\n1\n[2, 4, 0]\n\n\nIncrease i\n2\n[2, 4, 3]\n\n\n\nThe minimum value in gameScore is 2, and this is the maximum possible minimum among all configurations. Hence, 2 is the output.\n\n \nConstraints:\n\n2 <= n == points.length <= 5 * 10^4\n1 <= points[i] <= 10^6\n1 <= m <= 10^9",
+    "why": "归档初稿未通过完整测试组。此处使用固定的公开输入观察编排行为。",
+    "adjustment": "用同一份归档修订跑固定输入，并保留原程序和修订程序的回执。",
+    "limitation": "公开回放仅对当前输入做精确输出匹配，完整测试组按原版 Linux 判题器判定。",
+    "programs": {
+      "before": "solutions/prospective/3762-before.py",
+      "after": "solutions/prospective/3762-after.py"
+    },
+    "sha256": {
+      "before": "d3987ecfd0c5933be318991ca12041bda35cc83071eaaf9f8b3d9be888a6f3cf",
+      "after": "252b799acec993ce47b85ec0e957f2e160a454cc7dba29cdd0fe4ecfc5aa6fec"
+    },
+    "method": "maxScore",
+    "formal_history": {
+      "baseline": "failed",
+      "revision": "failed"
+    },
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 8
+    }
+  }
+}

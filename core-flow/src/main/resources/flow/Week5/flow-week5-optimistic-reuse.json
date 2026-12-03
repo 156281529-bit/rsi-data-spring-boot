@@ -1,0 +1,54 @@
+{
+  "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_OPTIMISTIC_REUSE",
+  "name": "WEEK5_OPTIMISTIC_REUSE",
+  "title": "基线复用负对照",
+  "type": "flow",
+  "params": [
+    {
+      "name": "structure",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "results": [
+    {
+      "name": "candidateReceipt",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "WEEK5_OPTIMISTIC_REUSE_NODE",
+      "type": "event",
+      "title": "基线复用负对照",
+      "reference": "WEEK5_OPTIMISTIC_REUSE",
+      "params": [
+        {
+          "name": "structure",
+          "type": "String",
+          "notnull": true
+        }
+      ],
+      "results": [
+        {
+          "name": "candidateReceipt",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "WEEK5_OPTIMISTIC_REUSE_NODE",
+      "condition": "true"
+    },
+    {
+      "source": "WEEK5_OPTIMISTIC_REUSE_NODE",
+      "target": "end",
+      "condition": "true"
+    }
+  ]
+}

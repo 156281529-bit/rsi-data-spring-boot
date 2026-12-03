@@ -1,0 +1,21 @@
+{
+  "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_CANDIDATE_TIMEOUT_CONTROL",
+  "name": "WEEK5_CANDIDATE_TIMEOUT_CONTROL",
+  "title": "候选超时负对照",
+  "type": "flow",
+  "params": [{"name": "structure", "type": "String", "notnull": true}],
+  "results": [{"name": "candidateReceipt", "type": "String", "notnull": true}],
+  "nodes": [
+    {
+      "id": "TIMEOUT",
+      "type": "event",
+      "reference": "WEEK5_CANDIDATE_TIMEOUT_CONTROL",
+      "params": [{"name": "structure", "type": "String", "notnull": true}],
+      "results": [{"name": "candidateReceipt", "type": "String", "notnull": true}]
+    }
+  ],
+  "routes": [
+    {"source": "start", "target": "TIMEOUT", "condition": "true"},
+    {"source": "TIMEOUT", "target": "end", "condition": "true"}
+  ]
+}

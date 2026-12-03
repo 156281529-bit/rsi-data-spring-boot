@@ -1,0 +1,66 @@
+{
+  "case_definition": {
+    "case_id": 11,
+    "task_id": "abc320_c",
+    "title": "留出案例 11 · abc320_c",
+    "input": "1\n9\n9\n9\n",
+    "expected": "2",
+    "previous_output": "0",
+    "adjustment": "枚举停盘顺序并按严格递增时刻寻找同一数字。",
+    "why": "旧程序独立取每个盘第一次出现位置，允许同时停盘。",
+    "limitation": "固定已有反例。",
+    "input_source": "历史独立反例",
+    "formal_history": {
+      "before": {
+        "passed": 1,
+        "total": 2,
+        "reward": 0.0
+      },
+      "after": {
+        "passed": 15,
+        "total": 15,
+        "reward": 1.0
+      }
+    },
+    "programs": {
+      "before": "solutions/before/abc320_c.py",
+      "after": "solutions/after/abc320_c.py"
+    },
+    "sha256": {
+      "before": "c239c0501f3ac7fd76bf815a505cd046b96e6ec3427373c86a2d9d44519eaaf8",
+      "after": "bca662dc2be1b2822827700fe74ccb4c094cc6f4c84f3235919d4c7e0387bb11"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 8
+    },
+    "transfer_profile": {
+      "constraintTags": [
+        "sequential-state",
+        "periodic-state"
+      ],
+      "failureTags": [
+        "transition-boundary",
+        "simultaneous-action"
+      ],
+      "constraintSummary": "三台周期转盘同一时刻最多停一台"
+    },
+    "regression": {
+      "input": "5\n11111\n22222\n33333\n",
+      "expected": "-1",
+      "source": "公开样例，三台转盘无共同数字"
+    },
+    "acceptance": {
+      "input": "2\n01\n01\n01\n",
+      "expected": "4",
+      "source": "手算，三个停盘时刻最早为 0、2、4"
+    }
+  }
+}

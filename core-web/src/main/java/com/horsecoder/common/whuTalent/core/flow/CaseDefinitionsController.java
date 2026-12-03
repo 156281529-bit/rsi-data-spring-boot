@@ -12,8 +12,9 @@ import org.springframework.http.HttpStatus;
 public class CaseDefinitionsController {
     @GetMapping("/api/cases/{number}")
     public Object definition(@PathVariable int number) throws Exception {
-        if (number < 1 || number > 10) throw new ResponseStatusException(HttpStatus.NOT_FOUND);
-        ClassPathResource resource = new ClassPathResource("flow/week4-case/case" + number + ".json");
+        if (number < 1 || number > 31) throw new ResponseStatusException(HttpStatus.NOT_FOUND);
+        String directory = number <= 10 ? "flow/week4-case/" : number <= 19 ? "week5-transfer/" : "week5-prospective/";
+        ClassPathResource resource = new ClassPathResource(directory + "case" + number + ".json");
         try (java.io.InputStream stream = resource.getInputStream()) {
             return JSON.parse(StreamUtils.copyToString(stream, StandardCharsets.UTF_8));
         }

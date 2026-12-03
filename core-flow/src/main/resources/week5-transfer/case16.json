@@ -1,0 +1,77 @@
+{
+  "case_definition": {
+    "case_id": 16,
+    "task_id": "abc350_e",
+    "title": "扩展留出案例 16 · abc350_e",
+    "input": "314159265358979323 4 223606797 173205080\n",
+    "expected": "6418410657.7408381",
+    "previous_output": "6418410657.740838050842285",
+    "input_source": "历史公开样例",
+    "why": "大数公开样例在精确小数串口径下不同",
+    "adjustment": "归档修订用高精度处理期望费用",
+    "limitation": "题面容差和固定小数串是不同口径。历史正式判分修订后仍失败。",
+    "formal_history": {
+      "before": {
+        "reward": 0.0,
+        "passed": 2,
+        "total": 3,
+        "results": [
+          1,
+          1,
+          -2
+        ],
+        "judge_python": "3.12.16",
+        "judge_platform": "Linux"
+      },
+      "after": {
+        "passed": 5,
+        "total": 6,
+        "results": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          -2
+        ],
+        "reward": 0.0,
+        "judge_platform": "Linux",
+        "judge_python": "3.12.16",
+        "id": "abc350_e",
+        "after_sha256": "035748dd64d63edf0f364ca1d3ffb7ecec78a7c7ecc97f8a189562f91edaaf4a",
+        "dataset_sha256": "7d5d1fc079ae6f5d7edba68912a200b781b4d30e7ac636817b70204726806f1f",
+        "groups_available": 23,
+        "error_code": -2
+      }
+    },
+    "programs": {
+      "before": "solutions/before/abc350_e.py",
+      "after": "solutions/after/abc350_e.py"
+    },
+    "sha256": {
+      "before": "500634144efaafefbadccfaaca40de1ffbecc8c9216eb6ed09e212b3f9a5c18b",
+      "after": "035748dd64d63edf0f364ca1d3ffb7ecec78a7c7ecc97f8a189562f91edaaf4a"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 8
+    },
+    "transfer_profile": {
+      "constraintTags": [
+        "numeric-output",
+        "large-state"
+      ],
+      "failureTags": [
+        "numeric-precision"
+      ],
+      "constraintSummary": "在很大的整数状态上选除法动作，使期望费用最小"
+    }
+  }
+}

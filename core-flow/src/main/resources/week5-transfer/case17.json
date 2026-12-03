@@ -1,0 +1,57 @@
+{
+  "case_definition": {
+    "case_id": 17,
+    "task_id": "abc382_g",
+    "title": "扩展留出案例 17 · abc382_g",
+    "input": "1\n2 -1 0 0 0\n",
+    "expected": "1",
+    "previous_output": "2",
+    "input_source": "历史独立邻接反例",
+    "why": "相邻横竖砖可以一步到达，归档基线多算一步",
+    "adjustment": "归档修订按周期和对称性查邻接距离",
+    "limitation": "按历史独立反例精确重放。",
+    "formal_history": {
+      "before": {
+        "reward": 0.0,
+        "passed": 1,
+        "total": 2,
+        "results": [
+          1,
+          -2
+        ],
+        "judge_python": "3.12.16",
+        "judge_platform": "Linux"
+      }
+    },
+    "programs": {
+      "before": "solutions/before/abc382_g.py",
+      "after": "solutions/after/abc382_g.py"
+    },
+    "sha256": {
+      "before": "953fe8273524c14f15c970230299c6c31a63b7f4717a9623f5786c35d9598df7",
+      "after": "88eabfcddec90c220f9e91f195370516b52a9359650cb53e3cbce7c6f94a30a7"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 8
+    },
+    "transfer_profile": {
+      "constraintTags": [
+        "grid-adjacency",
+        "graph-order"
+      ],
+      "failureTags": [
+        "local-check-insufficient",
+        "transition-boundary"
+      ],
+      "constraintSummary": "按砖块共边的邻接关系求跨条带最短步数"
+    }
+  }
+}

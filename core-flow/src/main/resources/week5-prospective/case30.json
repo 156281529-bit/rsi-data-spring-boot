@@ -1,0 +1,36 @@
+{
+  "case_definition": {
+    "case_id": 30,
+    "task_id": "abc392_d",
+    "title": "Doubles",
+    "input": "3\n5 1 1 1 1 1\n4 2 2 2 2\n3 1 1 2",
+    "expected": "0.666666666666667",
+    "statement": "There are N dice.\r\nThe i-th die has K_i faces, with the numbers A_{i,1}, A_{i,2}, \\ldots, A_{i,K_i} written on them.\r\nWhen you roll this die, each face appears with probability \\frac{1}{K_i}.\nYou choose two dice from the N dice and roll them.\r\nDetermine the maximum probability that the two dice show the same number, when the dice are chosen optimally.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN\r\nK_1 A_{1,1} A_{1,2} \\dots A_{1,K_1}\r\n\\vdots\r\nK_N A_{N,1} A_{N,2} \\dots A_{N,K_N}\n\nOutput\n\nPrint the answer.\r\nYour answer is considered correct if the absolute or relative error from the true solution does not exceed 10^{-8}.\n\nConstraints\n\n\n- 2 \\leq N \\leq 100\n- 1 \\leq K_i\n- K_1 + K_2 + \\dots + K_N \\leq 10^5\n- 1 \\leq A_{i,j} \\leq 10^5\n- All input values are integers.\n\nSample Input 1\n\n3\r\n3 1 2 3\r\n4 1 2 2 1\r\n6 1 2 3 4 5 6\n\nSample Output 1\n\n0.333333333333333\r\n\n\n- When choosing the 1st and 2nd dice, the probability that the outcomes are the same is \\frac{1}{3}.\n- When choosing the 1st and 3rd dice, the probability is \\frac{1}{6}.\n- When choosing the 2nd and 3rd dice, the probability is \\frac{1}{6}.\n\nTherefore, the maximum probability is \\frac{1}{3} = 0.3333333333\\ldots.\n\nSample Input 2\n\n3\r\n5 1 1 1 1 1\r\n4 2 2 2 2\r\n3 1 1 2\n\nSample Output 2\n\n0.666666666666667",
+    "why": "归档初稿未通过完整测试组。此处使用固定的公开输入观察编排行为。",
+    "adjustment": "用同一份归档修订跑固定输入，并保留原程序和修订程序的回执。",
+    "limitation": "公开回放仅对当前输入做精确输出匹配，完整测试组按原版 Linux 判题器判定。",
+    "programs": {
+      "before": "solutions/prospective/abc392_d-before.py",
+      "after": "solutions/prospective/abc392_d-after.py"
+    },
+    "sha256": {
+      "before": "8c20d38875e95cb5226cc19c45e399b2d1e007ff1ec4b3a5810336ddd3732fd8",
+      "after": "3ed8b2fd58ca83a67bbe5ee3868ee805f0b934e96f6ce55096363cd3284b1414"
+    },
+    "method": null,
+    "formal_history": {
+      "baseline": "failed",
+      "revision": "failed"
+    },
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 8
+    }
+  }
+}

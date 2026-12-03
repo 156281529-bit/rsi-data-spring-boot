@@ -1,0 +1,36 @@
+{
+  "case_definition": {
+    "case_id": 21,
+    "task_id": "abc367_g",
+    "title": "Sum of (XOR^K or 0)",
+    "input": "3 2 2\n1 2 3\n",
+    "expected": "14",
+    "statement": "You are given positive integers N, M, K, and a sequence of non-negative integers: A=(A_1,A_2,\\ldots,A_N).\nFor a non-empty non-negative integer sequence B=(B_1,B_2,\\ldots,B_{|B|}), we define its score as follows.\n\n- If the length of B is a multiple of M: (B_1 \\oplus B_2 \\oplus \\dots \\oplus B_{|B|})^K\n- Otherwise: 0\n\nHere, \\oplus represents the bitwise XOR.\nFind the sum, modulo 998244353, of the scores of the 2^N-1 non-empty subsequences of A.\nWhat is bitwise XOR? The bitwise XOR of non-negative integers A and B, denoted as A \\oplus B, is defined as follows: - In the binary representation of A \\oplus B, the digit at position 2^k (k \\geq 0) is 1 if exactly one of A and B has a 1 in that position in their binary representations, and 0 otherwise. For example, 3 \\oplus 5 = 6 (in binary: 011 \\oplus 101 = 110). In general, the XOR of k integers p_1, \\dots, p_k is defined as (\\cdots ((p_1 \\oplus p_2) \\oplus p_3) \\oplus \\cdots \\oplus p_k), and it can be proved that this is independent of the order of p_1, \\dots, p_k.\n\nInput\n\nThe input is given from Standard Input in the following format:\nN M K\r\nA_1 A_2 \\ldots A_N\n\nOutput\n\nPrint the answer.\n\nConstraints\n\n\n- 1 \\leq N,K \\leq 2 \\times 10^5\n- 1 \\leq M \\leq 100\n- 0 \\leq A_i < 2^{20}\n- All input values are integers.\n\nSample Input 1\n\n3 2 2\r\n1 2 3\n\nSample Output 1\n\n14\r\n\nHere are the scores of the 2^3-1=7 non-empty subsequences of A.\n\n- (1): 0\n- (2): 0\n- (3): 0\n- (1,2): (1\\oplus2)^2=9\n- (1,3): (1\\oplus3)^2=4\n- (2,3): (2\\oplus3)^2=1\n- (1,2,3): 0\n\nTherefore, the sought sum is 0+0+0+9+4+1+0=14.\n\nSample Input 2\n\n10 5 3\r\n100 100 100 100 100 100 100 100 100 100\n\nSample Output 2\n\n252000000\n\nSample Input 3\n\n16 4 100\r\n7053 3876 3178 8422 7802 5998 2334 6757 6889 6637 7365 9495 7848 9026 7312 6558\n\nSample Output 3\n\n432440016",
+    "why": "归档初稿未通过完整测试组。此处使用固定的公开输入观察编排行为。",
+    "adjustment": "用同一份归档修订跑固定输入，并保留原程序和修订程序的回执。",
+    "limitation": "公开回放仅对当前输入做精确输出匹配，完整测试组按原版 Linux 判题器判定。",
+    "programs": {
+      "before": "solutions/prospective/abc367_g-before.py",
+      "after": "solutions/prospective/abc367_g-after.py"
+    },
+    "sha256": {
+      "before": "4291d6ec56d1c17ab016167412a1d110ace505d3e4fa8defd7c2e604b38e42a5",
+      "after": "6216f099ca087fc6e2639d235c74de9a6d76308a9dd48460a4773c826aa6718e"
+    },
+    "method": null,
+    "formal_history": {
+      "baseline": "failed",
+      "revision": "failed"
+    },
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 8
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "case_definition": {
+    "case_id": 14,
+    "task_id": "abc400_g",
+    "title": "留出案例 14 · abc400_g",
+    "input": "1\n4 2\n0 1 3\n2 0 1\n1 4 0\n0 2 2\n",
+    "expected": "10",
+    "previous_output": "9",
+    "adjustment": "记录选择数及各属性的奇偶状态，满足全局配对约束。",
+    "why": "局部优先的配对选择在四个蛋糕上得到 9，穷举配对最大值为 10。",
+    "limitation": "固定已有反例。",
+    "input_source": "历史独立反例",
+    "formal_history": {
+      "before": {
+        "passed": 2,
+        "total": 3,
+        "reward": 0.0
+      },
+      "after": {
+        "passed": 6,
+        "total": 6,
+        "reward": 1.0
+      }
+    },
+    "programs": {
+      "before": "solutions/before/abc400_g.py",
+      "after": "solutions/after/abc400_g.py"
+    },
+    "sha256": {
+      "before": "3d2d274cee3df3742c35674c8e550a5faf86f3a65160b56a575450b8d59a5d2d",
+      "after": "419b72814cb0b6ca5ac00c04cbfe766e615abf3f142eb7f9b7e3429389dcbc13"
+    },
+    "method": null,
+    "steps": [
+      "run_before",
+      "explain_adjustment",
+      "run_after",
+      "verify_expected"
+    ],
+    "execution_budget": {
+      "revision_attempts": 1,
+      "timeout_seconds": 8
+    },
+    "transfer_profile": {
+      "constraintTags": [
+        "global-pairing",
+        "capacity-constraint"
+      ],
+      "failureTags": [
+        "local-check-insufficient"
+      ],
+      "constraintSummary": "选出的蛋糕两两配对，同对使用相同属性，最大化总分"
+    }
+  }
+}
