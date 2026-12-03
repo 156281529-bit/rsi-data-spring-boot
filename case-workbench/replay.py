@@ -1,4 +1,4 @@
-"""Execute the ten explicitly selected public case definitions."""
+"""Execute a selected public case or one side of its replay."""
 import argparse
 import hashlib
 import json
@@ -16,24 +16,34 @@ print(json.dumps(getattr(ns['Solution'](),m)(*args)))
 """
 
 
-def run(number):
-    if number not in range(1, 11):
+def case_definition(number):
+    if not 1 <= number <= 10:
         raise ValueError("Case number must be 1 through 10")
-    case = json.loads((ROOT.parent / "core-flow/src/main/resources/flow/week4-case" / f"case{number}.json").read_bytes())["case_definition"]
+    path = ROOT.parent / "core-flow/src/main/resources/flow/week4-case" / f"case{number}.json"
+    return json.loads(path.read_bytes())["case_definition"]
+
+
+def run_program(case, side):
+    program = ROOT / case["programs"][side]
+    if hashlib.sha256(program.read_bytes()).hexdigest() != case["sha256"][side]:
+        raise ValueError("Case program digest mismatch")
+    command = [sys.executable, "-I", str(program)]
+    if case["method"]:
+        command = [sys.executable, "-I", "-c", CALL, str(program), case["method"]]
+    result = subprocess.run(command, input=case["input"], text=True, capture_output=True,
+                            check=True, timeout=case["execution_budget"]["timeout_seconds"])
+    return result.stdout.strip()
+
+
+def run(number):
+    case = case_definition(number)
     assert case["steps"] == ["run_before", "explain_adjustment", "run_after", "verify_expected"]
     outputs = {}
     trace = []
     for step in case["steps"]:
         if step in ("run_before", "run_after"):
             side = step.removeprefix("run_")
-            program = ROOT / case["programs"][side]
-            assert hashlib.sha256(program.read_bytes()).hexdigest() == case["sha256"][side]
-            command = [sys.executable, "-I", str(program)]
-            if case["method"]:
-                command = [sys.executable, "-I", "-c", CALL, str(program), case["method"]]
-            result = subprocess.run(command, input=case["input"], text=True, capture_output=True,
-                                    check=True, timeout=case["execution_budget"]["timeout_seconds"])
-            outputs[side] = result.stdout.strip()
+            outputs[side] = run_program(case, side)
             trace.append({"stage": step, "output": outputs[side]})
         elif step == "explain_adjustment":
             trace.append({"stage": step, "adjustment": case["adjustment"]})
@@ -50,5 +60,12 @@ def run(number):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--case", type=int, required=True)
+    parser.add_argument("--side", choices=["before", "after"])
     args = parser.parse_args()
-    print(json.dumps(run(args.case), ensure_ascii=True))
+    if args.side:
+        definition = case_definition(args.case)
+        result = dict(case_id=args.case, task_id=definition["task_id"],
+                      side=args.side, output=run_program(definition, args.side))
+    else:
+        result = run(args.case)
+    print(json.dumps(result, ensure_ascii=True))

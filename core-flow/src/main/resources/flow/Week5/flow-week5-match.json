@@ -1,0 +1,74 @@
+{
+  "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_MATCH_EXPERIENCE",
+  "name": "WEEK5_MATCH_EXPERIENCE",
+  "title": "验证有失败证据并读取人工经验",
+  "type": "flow",
+  "params": [
+    {
+      "name": "baselineReceipt",
+      "type": "String",
+      "notnull": true
+    },
+    {
+      "name": "expected",
+      "type": "String",
+      "notnull": true
+    },
+    {
+      "name": "experience",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "results": [
+    {
+      "name": "experienceNote",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "WEEK5_MATCH_EXPERIENCE_NODE",
+      "type": "event",
+      "title": "验证有失败证据并读取人工经验",
+      "reference": "WEEK5_MATCH_EXPERIENCE",
+      "params": [
+        {
+          "name": "baselineReceipt",
+          "type": "String",
+          "notnull": true
+        },
+        {
+          "name": "expected",
+          "type": "String",
+          "notnull": true
+        },
+        {
+          "name": "experience",
+          "type": "String",
+          "notnull": true
+        }
+      ],
+      "results": [
+        {
+          "name": "experienceNote",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "WEEK5_MATCH_EXPERIENCE_NODE",
+      "condition": "true"
+    },
+    {
+      "source": "WEEK5_MATCH_EXPERIENCE_NODE",
+      "target": "end",
+      "condition": "true"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_VERIFY",
+  "name": "WEEK5_VERIFY",
+  "title": "同输入复核修订输出",
+  "type": "flow",
+  "params": [
+    {
+      "name": "baselineReceipt",
+      "type": "String",
+      "notnull": true
+    },
+    {
+      "name": "candidateReceipt",
+      "type": "String",
+      "notnull": true
+    },
+    {
+      "name": "expected",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "results": [
+    {
+      "name": "verification",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "WEEK5_VERIFY_NODE",
+      "type": "event",
+      "title": "同输入复核修订输出",
+      "reference": "WEEK5_VERIFY",
+      "params": [
+        {
+          "name": "baselineReceipt",
+          "type": "String",
+          "notnull": true
+        },
+        {
+          "name": "candidateReceipt",
+          "type": "String",
+          "notnull": true
+        },
+        {
+          "name": "expected",
+          "type": "String",
+          "notnull": true
+        }
+      ],
+      "results": [
+        {
+          "name": "verification",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "WEEK5_VERIFY_NODE",
+      "condition": "true"
+    },
+    {
+      "source": "WEEK5_VERIFY_NODE",
+      "target": "end",
+      "condition": "true"
+    }
+  ]
+}

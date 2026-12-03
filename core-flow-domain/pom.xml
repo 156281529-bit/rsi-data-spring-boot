@@ -13,7 +13,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <core-domain-version>1.0.0</core-domain-version>
         <lombok-version>1.18.2</lombok-version>
-        <flow-version>0.4.14</flow-version>
+        <flow-version>0.4.15</flow-version>
     </properties>
 
     <dependencies>

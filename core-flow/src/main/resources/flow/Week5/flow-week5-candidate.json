@@ -1,0 +1,54 @@
+{
+  "id": "@com.horsecoder.common.whuTalent.dataTesting.core/WEEK5_RUN_CANDIDATE",
+  "name": "WEEK5_RUN_CANDIDATE",
+  "title": "运行归档修订",
+  "type": "flow",
+  "params": [
+    {
+      "name": "structure",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "results": [
+    {
+      "name": "candidateReceipt",
+      "type": "String",
+      "notnull": true
+    }
+  ],
+  "nodes": [
+    {
+      "id": "WEEK5_RUN_CANDIDATE_NODE",
+      "type": "event",
+      "title": "运行归档修订",
+      "reference": "WEEK5_RUN_CANDIDATE",
+      "params": [
+        {
+          "name": "structure",
+          "type": "String",
+          "notnull": true
+        }
+      ],
+      "results": [
+        {
+          "name": "candidateReceipt",
+          "type": "String",
+          "notnull": true
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "source": "start",
+      "target": "WEEK5_RUN_CANDIDATE_NODE",
+      "condition": "true"
+    },
+    {
+      "source": "WEEK5_RUN_CANDIDATE_NODE",
+      "target": "end",
+      "condition": "true"
+    }
+  ]
+}

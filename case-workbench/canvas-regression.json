@@ -1,0 +1,264 @@
+{
+  "checkedAt": "2026-12-03T10:05:56.759Z",
+  "rounds": [
+    {
+      "round": 1,
+      "passed": 10,
+      "receipts": [
+        {
+          "caseNumber": 1,
+          "task": "abc319_c",
+          "before": "0.6666666666666666",
+          "after": "0.666666666666666666666666666667",
+          "expected": "0.666666666666666666666666666667",
+          "invocation": "ee02943c-96b9-43f7-bfc8-9cbd3e636e5e"
+        },
+        {
+          "caseNumber": 2,
+          "task": "abc324_f",
+          "before": "2.6666666666666670",
+          "after": "2.6666666666666667",
+          "expected": "2.6666666666666667",
+          "invocation": "01c6e87f-615d-4997-aec4-32ea0a9f3628"
+        },
+        {
+          "caseNumber": 3,
+          "task": "arc184_c",
+          "before": "5",
+          "after": "4",
+          "expected": "4",
+          "invocation": "082ce57e-69c0-41c1-b722-57f82b34f360"
+        },
+        {
+          "caseNumber": 4,
+          "task": "abc376_g",
+          "before": "83187032",
+          "after": "582309208",
+          "expected": "582309208",
+          "invocation": "9b8a7e7e-a80d-4584-ac92-6dbb26d32a84"
+        },
+        {
+          "caseNumber": 5,
+          "task": "arc186_c",
+          "before": "1",
+          "after": "0",
+          "expected": "0",
+          "invocation": "1cf5c1d2-458b-49fe-be03-886284d7bc9e"
+        },
+        {
+          "caseNumber": 6,
+          "task": "arc186_d",
+          "before": "3",
+          "after": "2",
+          "expected": "2",
+          "invocation": "52696f87-1b91-43c9-9680-3b59d15e41c9"
+        },
+        {
+          "caseNumber": 7,
+          "task": "arc186_e",
+          "before": "912271155",
+          "after": "417833302",
+          "expected": "417833302",
+          "invocation": "36b66c09-2aeb-47a0-a854-a74b52654578"
+        },
+        {
+          "caseNumber": 8,
+          "task": "arc188_d",
+          "before": "231709392",
+          "after": "758094847",
+          "expected": "758094847",
+          "invocation": "d8e90919-2bdc-4ab5-938f-68610a0633d3"
+        },
+        {
+          "caseNumber": 9,
+          "task": "3638",
+          "before": "2",
+          "after": "1",
+          "expected": "1",
+          "invocation": "07d84fb3-9938-4edc-a8a7-d19652dd8abc"
+        },
+        {
+          "caseNumber": 10,
+          "task": "arc195_d",
+          "before": "2",
+          "after": "3",
+          "expected": "3",
+          "invocation": "26a3f33d-26a6-4728-84aa-cd41d219af8a"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "passed": 10,
+      "receipts": [
+        {
+          "caseNumber": 1,
+          "task": "abc319_c",
+          "before": "0.6666666666666666",
+          "after": "0.666666666666666666666666666667",
+          "expected": "0.666666666666666666666666666667",
+          "invocation": "7aeb5390-4d2e-4242-9864-84c3bf63af0e"
+        },
+        {
+          "caseNumber": 2,
+          "task": "abc324_f",
+          "before": "2.6666666666666670",
+          "after": "2.6666666666666667",
+          "expected": "2.6666666666666667",
+          "invocation": "20845479-f9d1-4eb9-abec-edfde73838b2"
+        },
+        {
+          "caseNumber": 3,
+          "task": "arc184_c",
+          "before": "5",
+          "after": "4",
+          "expected": "4",
+          "invocation": "028b415c-6400-4fce-8aa9-ccef205a82e9"
+        },
+        {
+          "caseNumber": 4,
+          "task": "abc376_g",
+          "before": "83187032",
+          "after": "582309208",
+          "expected": "582309208",
+          "invocation": "0d45e29b-43de-4df3-b70f-87de04410a56"
+        },
+        {
+          "caseNumber": 5,
+          "task": "arc186_c",
+          "before": "1",
+          "after": "0",
+          "expected": "0",
+          "invocation": "acf3bc79-e2df-4415-8c56-416f9c62008c"
+        },
+        {
+          "caseNumber": 6,
+          "task": "arc186_d",
+          "before": "3",
+          "after": "2",
+          "expected": "2",
+          "invocation": "00fc1134-a962-4419-a367-e7d0c42907ef"
+        },
+        {
+          "caseNumber": 7,
+          "task": "arc186_e",
+          "before": "912271155",
+          "after": "417833302",
+          "expected": "417833302",
+          "invocation": "38dc74c9-7adb-4cd3-b94d-3b78e4c4604a"
+        },
+        {
+          "caseNumber": 8,
+          "task": "arc188_d",
+          "before": "231709392",
+          "after": "758094847",
+          "expected": "758094847",
+          "invocation": "33f36d3d-ad6f-478b-919f-a865d30874f6"
+        },
+        {
+          "caseNumber": 9,
+          "task": "3638",
+          "before": "2",
+          "after": "1",
+          "expected": "1",
+          "invocation": "e743053e-7d06-4729-9029-4afc556f1f76"
+        },
+        {
+          "caseNumber": 10,
+          "task": "arc195_d",
+          "before": "2",
+          "after": "3",
+          "expected": "3",
+          "invocation": "fa438635-89e0-419b-a8b4-bbbbdc01effa"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "passed": 10,
+      "receipts": [
+        {
+          "caseNumber": 1,
+          "task": "abc319_c",
+          "before": "0.6666666666666666",
+          "after": "0.666666666666666666666666666667",
+          "expected": "0.666666666666666666666666666667",
+          "invocation": "dc2fa314-8155-4f37-a905-e0647abacd83"
+        },
+        {
+          "caseNumber": 2,
+          "task": "abc324_f",
+          "before": "2.6666666666666670",
+          "after": "2.6666666666666667",
+          "expected": "2.6666666666666667",
+          "invocation": "d8ee2a11-aaef-4d8c-b760-2bada98b9b58"
+        },
+        {
+          "caseNumber": 3,
+          "task": "arc184_c",
+          "before": "5",
+          "after": "4",
+          "expected": "4",
+          "invocation": "57453cce-7367-45e5-a35e-81feb9688ea1"
+        },
+        {
+          "caseNumber": 4,
+          "task": "abc376_g",
+          "before": "83187032",
+          "after": "582309208",
+          "expected": "582309208",
+          "invocation": "0272a2ed-7764-4e7a-9cf0-affbd4a51baf"
+        },
+        {
+          "caseNumber": 5,
+          "task": "arc186_c",
+          "before": "1",
+          "after": "0",
+          "expected": "0",
+          "invocation": "ac4287c6-096e-4a99-ad72-3a471b2779ed"
+        },
+        {
+          "caseNumber": 6,
+          "task": "arc186_d",
+          "before": "3",
+          "after": "2",
+          "expected": "2",
+          "invocation": "412ad5b5-ad00-46c0-a004-7f8512d1316a"
+        },
+        {
+          "caseNumber": 7,
+          "task": "arc186_e",
+          "before": "912271155",
+          "after": "417833302",
+          "expected": "417833302",
+          "invocation": "5ad1d4d3-a07a-4220-af60-27e6fb033137"
+        },
+        {
+          "caseNumber": 8,
+          "task": "arc188_d",
+          "before": "231709392",
+          "after": "758094847",
+          "expected": "758094847",
+          "invocation": "bb23b116-3fde-46bf-bbeb-1dcc79dffd01"
+        },
+        {
+          "caseNumber": 9,
+          "task": "3638",
+          "before": "2",
+          "after": "1",
+          "expected": "1",
+          "invocation": "f4c91077-bf33-42af-a4b5-b47b6efea9fb"
+        },
+        {
+          "caseNumber": 10,
+          "task": "arc195_d",
+          "before": "2",
+          "after": "3",
+          "expected": "3",
+          "invocation": "97d906c3-cf0b-4bc2-aab3-6095a431472c"
+        }
+      ]
+    }
+  ],
+  "uniqueInvocations": 30
+}
